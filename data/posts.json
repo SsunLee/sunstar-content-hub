@@ -4,15 +4,58 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-04T08:56:53.155Z",
-  "expectedPublicCount": 1678,
-  "total": 1678,
+  "generatedAt": "2026-12-04T19:02:33.431Z",
+  "expectedPublicCount": 1679,
+  "total": 1679,
   "counts": {
     "entertainment": 477,
-    "stocks": 242,
+    "stocks": 243,
     "archive": 959
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224504494256",
+      "logNo": "224504494256",
+      "title": "빽다방 미니언즈 캘린더 판매점 1,253곳, 더본코리아 실적은 어떻게 봐야 할까요",
+      "url": "https://blog.naver.com/tnsqo1126/224504494256",
+      "publishedAt": "2026-12-04T13:28:25.000Z",
+      "dateLabel": "2026. 12. 4.",
+      "category": "stocks",
+      "categoryLabel": "주식",
+      "sourceCategoryNo": "109",
+      "summary": "본문 이해를 돕기 위한 연출 이미지입니다. 캘린더와 젤리를 함께 파는 곳은 726곳입니다 빽다방이 12월 3일 미니언즈 협업 상품을 출시했습니다. 공식 판매점 명단에는 탁상 캘린더 판매점이 1,253곳, 구미얌 젤리 판매점이 765곳 올라 있습니다. 두 명단에 같은 이름으로 실린 매장은 726곳입니다. 이 숫자로 알 수 있는 것은 상품을 어디에서 취급하는지까지입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjM1/MDAxNzk2MzkwODcyMjEw.r0EqnsEwmuvBFT8aHr-5KHdA6CrWDoQ92IfQEs39Z_kg.4tU9L-nISV4HWbMMokf13qNthfxlH-e7tVTGrCuiAa8g.PNG/hero.png?type=s3",
+      "tags": [
+        "빽다방",
+        "미니언즈캘린더",
+        "더본코리아",
+        "빽다방미니언즈",
+        "더본코리아실적"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "판매점 수를 더하면 726곳이 두 번 들어갑니다",
+          "body": "가락시장역점은 캘린더 명단에만, 구파발역미켈란점은 젤리 명단에만 있습니다. KBS본관점은 양쪽에 모두 올라 있습니다. 가까운 매장 한 곳에서 두 상품을 사려는 분이라면 상품별 명단에 매장 이름이 모두 있는지 살펴본 뒤 재고를 확인하는 편이 좋습니다."
+        },
+        {
+          "heading": "9월 말 빽다방 점포와 12월 행사 매장은 어떻게 다를까요",
+          "body": "더본코리아가 11월 13일 제출한 분기보고서에서 빽다방의 2026년 기초 점포 수는 1,819곳입니다. 1월부터 9월까지 58곳이 문을 열고 46곳이 문을 닫아 9월 말에는 1,831곳이 남았습니다. 아홉 달 동안 문을 연 점포 수와 문을 닫은 점포 수를 함께 봐야 실제로 늘어난 12곳이 보입니다."
+        },
+        {
+          "heading": "12월 주가와 다음 실적에서 확인할 점",
+          "body": "네이버증권 일봉에서 더본코리아의 12월 3일 종가는 14,410원, 4일 종가는 14,090원이었습니다. 하루 사이 320원, 전 거래일 종가 기준 약 2.22% 내렸습니다. 거래량은 15,239주에서 11,564주로 줄었습니다. 이는 상품 출시일과 다음 거래일의 주가 기록입니다. 두 날짜의 종가에는 캘린더 주문량이나 매장 방문객 수가 들어 있지 않습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-04T19:02:33.431Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:806271e7e39c59ecf60e0b733fa194881a95383c330817359b7db3df034242c9"
+    },
     {
       "id": "naver:tnsqo1126:224504245003",
       "logNo": "224504245003",
