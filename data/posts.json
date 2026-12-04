@@ -4,15 +4,148 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-03T15:03:03.465Z",
-  "expectedPublicCount": 1675,
-  "total": 1675,
+  "generatedAt": "2026-12-04T08:56:53.155Z",
+  "expectedPublicCount": 1678,
+  "total": 1678,
   "counts": {
-    "entertainment": 475,
+    "entertainment": 477,
     "stocks": 242,
-    "archive": 958
+    "archive": 959
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224504245003",
+      "logNo": "224504245003",
+      "title": "하츠투하츠 유하 근황, 12월 3일 대만 출국과 가오슝 AAA 출연 일정",
+      "url": "https://blog.naver.com/tnsqo1126/224504245003",
+      "publishedAt": "2026-12-04T08:55:16.000Z",
+      "dateLabel": "2026. 12. 4.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "일본 데뷔 기념 방송을 앞두고 공개한 유하 가오슝에서 유하를 만나는 날은 12월 5일 하츠투하츠 유하는 12월 3일 인천국제공항을 통해 대만 가오슝으로 떠났습니다. 유하가 멤버들과 함께 출연하는 날은 12월 5일 토요일입니다. 이틀 동안 열리는 아시아 아티스트 어워즈(AAA)에서 하츠투하츠는 첫날 가수 명단에 올랐습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjQw/MDAxNzk2Mzc0NDUzODE0.gZk-QlQ2qPohEH4OBwNzmCJRtqZ01uuFdo4LbLpiVzYg.e8S0uLq5dc7uHDKPV0XFUypnUnyhIp2lPJLMBe5nCxcg.JPEG/asset-06.jpg?type=s3",
+      "tags": [
+        "하츠투하츠",
+        "유하",
+        "유하근황",
+        "아시아아티스트어워즈",
+        "AAA2026",
+        "가오슝",
+        "아이코닉하트"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "가오슝에서 유하를 만나는 날은 12월 5일",
+          "body": "하츠투하츠 유하는 12월 3일 인천국제공항을 통해 대만 가오슝으로 떠났습니다. 유하가 멤버들과 함께 출연하는 날은 12월 5일 토요일입니다. 이틀 동안 열리는 아시아 아티스트 어워즈(AAA)에서 하츠투하츠는 첫날 가수 명단에 올랐습니다."
+        },
+        {
+          "heading": "오사카에서 헬로키티와 함께 춘 ‘STYLE’",
+          "body": "대만으로 떠나기 전 유하가 멤버들과 선 곳은 일본 오사카였습니다. 11월 28일 오전 11시 무렵, 하츠투하츠 여덟 멤버가 유니버설 스튜디오 재팬의 그래머시 파크 야외 무대에 올랐습니다. 하츠투하츠가 이곳에서 공연한 건 처음이었습니다."
+        },
+        {
+          "heading": "유하 기본 정보와 데뷔 후 첫 라디오",
+          "body": "유하는 2007년 4월 12일생으로, 2026년 12월 4일 기준 만 19세입니다. 일본 공식 프로필에는 영문 이름이 YUHA로 적혀 있습니다. 지우, 카르멘, 스텔라, 주은, 에이나, 이안, 예온과 함께 2025년 2월 ‘The Chase’로 한국에서 데뷔했습니다."
+        },
+        {
+          "heading": "지우와 나란히 선 영화 시사회",
+          "body": "같은 해 8월 7일에는 유하와 지우 두 사람이 영화 ‘악마가 이사왔다’ VIP 시사회에 참석했습니다. 장소는 서울 용산 CGV였습니다. 영화의 주연을 맡은 소녀시대 윤아를 응원하러 온 두 사람은 검은색 옷을 맞춰 입고 포토월에 섰습니다."
+        },
+        {
+          "heading": "도쿄에서 유하가 들려준 무대 화장 이야기",
+          "body": "올해 4월 9일 도쿄에서 열린 투에이엔 행사에서는 유하가 무대에 오를 때 쓰고 싶은 색을 이야기했습니다. 블러셔를 언제 쓰고 싶으냐는 질문에 무대에 설 때를 꼽았고, 복숭아를 닮은 색이 카메라에 잘 담긴다고 답했습니다. 함께 선 멤버들 가운데 주은은 두 색을 섞어 바르는 방법을 소개했습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-04T08:56:53.155Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:6d39b83b4419425142de863250fe5cd21a8d3292c36304db654ba1acf1a5a1bb"
+    },
+    {
+      "id": "naver:tnsqo1126:224503803590",
+      "logNo": "224503803590",
+      "title": "합천 해인사 템플스테이, 12월 주중에 묵을 방과 1박 참가비",
+      "url": "https://blog.naver.com/tnsqo1126/224503803590",
+      "publishedAt": "2026-12-04T03:11:25.000Z",
+      "dateLabel": "2026. 12. 4.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요. 오늘은 합천 해인사에서 평일에 하룻밤 묵는 여행이에요. 해인사 주중 휴식형은 오후 두 시에 짐을 풀고, 다섯 시가 조금 지나면 저녁 공양을 먹습니다. 늦게 도착해 잠만 자는 여행과는 하루의 리듬이 달라요. 이곳에서 하룻밤을 보내려면 내게 맞는 방과 첫날 도착 시각을 함께 정하는 게 좋습니다. 혼자 조용히 쉴 방도 있고 친구나 가족끼리 묵는 온돌방도 있어요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTc0/MDAxNzk2MzUzODAwNDYx.unQnPrdUOubwkJIEsMWF0u-2rEcDt8tCKikpguIZP-Ug.MKVMYJNwTm6RjKIjGxdMyBeu71jlrzF1eRwM7eLMOY4g.PNG/00-cover.png?type=s3",
+      "tags": [
+        "해인사템플스테이",
+        "합천여행",
+        "해인사",
+        "템플스테이숙소",
+        "가야산여행",
+        "합천1박2일"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224503526221",
+      "logNo": "224503526221",
+      "title": "KBS 단막극 ‘회상’, 임수향이 맡은 한세진은 왜 이유민을 선택했을까",
+      "url": "https://blog.naver.com/tnsqo1126/224503526221",
+      "publishedAt": "2026-12-03T23:11:16.000Z",
+      "dateLabel": "2026. 12. 4.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "서울패션위크 포토월에 선 임수향 동생을 수술한 의사는 누구였을까 KBS 단막극 ‘회상’에서 임수향이 맡은 한세진은 동생을 잃은 뒤 박중섭의 성형외과에 들어간 상담실장입니다. 세진이 배우 지망생 이유민에게 접근한 데는 이유가 있습니다. 병원에서 대리 수술이 벌어지는 순간을 붙잡으려면 누군가 수술대에 누워야 하기 때문입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTM1/MDAxNzk2MzM5NDE0NDM3.9GPDFeGW6WGzrZeVM0dbu7na1Y-won5gBEfnU1r_GXIg.0zDdUkN2PmGdG1ZhNHPKsvVzCKLdLmeQFQ7Lp2cHCQEg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "임수향",
+        "회상",
+        "사운드트랙",
+        "KBS드라마스페셜",
+        "한세진",
+        "이유민",
+        "김시은"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "동생을 수술한 의사는 누구였을까",
+          "body": "KBS 단막극 ‘회상’에서 임수향이 맡은 한세진은 동생을 잃은 뒤 박중섭의 성형외과에 들어간 상담실장입니다. 세진이 배우 지망생 이유민에게 접근한 데는 이유가 있습니다. 병원에서 대리 수술이 벌어지는 순간을 붙잡으려면 누군가 수술대에 누워야 하기 때문입니다."
+        },
+        {
+          "heading": "김시은이 연기한 이유민에게도 계획이 있다",
+          "body": "이유민은 아무 연고도 없는 병원의 비밀을 밝히려고 찾아온 사람이 아닙니다. 스물한 살인 유민에게 가장 절실한 일은 배우가 되는 것입니다. 기댈 가족도, 업계에서 자신을 밀어 줄 사람도 없는 유민은 세진의 제안에서 자신의 바람을 이룰 기회를 봅니다. 김시은이 맡은 인물이 세진의 말을 받아들이는 출발점입니다."
+        },
+        {
+          "heading": "임수향 기본 정보와 데뷔, 단사란에서 강미래까지",
+          "body": "임수향은 1990년 4월 19일생으로 방송일 기준 만 36세입니다. 2009년 영화 ‘4교시 추리영역’에 출연하며 영화에 데뷔했고, 2011년 SBS ‘신기생뎐’에서 무용을 전공한 단사란을 연기했습니다. 같은 시기 ‘파라다이스 목장’에도 출연해 평일에는 발랄한 여고생, 주말에는 속내를 쉽게 드러내지 않는 단사란으로 시청자를 만났습니다."
+        },
+        {
+          "heading": "‘닥터로이어’의 검사와 ‘회상’의 상담실장",
+          "body": "병원에서 동생을 잃었다는 설정은 임수향의 다른 배역을 떠올리게 합니다. 2022년 MBC ‘닥터로이어’에서 임수향이 연기한 금석영도 동생 석주를 잃습니다. 석주의 심장 수술을 집도한 사람은 누나가 사랑하는 흉부외과 의사 한이한입니다. 소지섭이 맡은 이한은 훗날 의사 출신 변호사가 되어 석영과 다시 마주합니다."
+        },
+        {
+          "heading": "산울림의 ‘회상’에서 시작한 두 여자의 이야기",
+          "body": "김규현 감독이 이 작품에서 짚은 감정은 복수심만이 아니었습니다. 세진이 그런 결심을 하기까지 보냈을 시간과 그동안의 외로움에도 관심을 기울였다고 합니다. 동생을 잃고 흘려보낸 3년을 떠올리면, 유민과 음식을 앞에 두고도 좀처럼 식사를 시작하지 못하는 세진의 모습이 다르게 다가옵니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-04T08:56:53.155Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:e6246094438429a84f8d46084dfc3b817db54851c7dee09d037b078272333d96"
+    },
     {
       "id": "naver:tnsqo1126:224503236440",
       "logNo": "224503236440",
