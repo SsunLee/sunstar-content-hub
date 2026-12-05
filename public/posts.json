@@ -4,15 +4,95 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-05T02:26:08.742Z",
-  "expectedPublicCount": 1680,
-  "total": 1680,
+  "generatedAt": "2026-12-05T13:18:23.444Z",
+  "expectedPublicCount": 1682,
+  "total": 1682,
   "counts": {
-    "entertainment": 478,
+    "entertainment": 479,
     "stocks": 243,
-    "archive": 959
+    "archive": 960
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224505244046",
+      "logNo": "224505244046",
+      "title": "갓세븐 박진영이 부산 지하철에서 읽은 세 쪽, 유퀴즈에서 꺼낸 이야기",
+      "url": "https://blog.naver.com/tnsqo1126/224505244046",
+      "publishedAt": "2026-12-05T08:54:26.000Z",
+      "dateLabel": "2026. 12. 5.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "일본 공식 팬클럽의 박진영 프로필 사진 부산역에서 탄 지하철, 손에 들린 책 갓세븐 박진영은 부산 지하철에서 책을 세 쪽 읽었다고 했습니다. 무선 이어폰 배터리가 떨어져 편의점에서 산 줄 이어폰을 끼고 있던 날이었습니다. 12월 3일 공개된 tvN ‘유 퀴즈 온 더 블럭’ 선공개에서 유재석이 사진 속 사연을 묻자, 박진영이 웃으며 내놓은 답입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDVfMjk4/MDAxNzk2NDYwODA1OTI4.P_254Yh0naAdcK-g2F-ugEqIfhJBkQIhwtwuInhg4Ksg.3c4RYkcq5otZN5UCzeJK78f3yi1zeDWhwaf3u2n4YyMg.JPEG/asset-08.jpg?type=s3",
+      "tags": [
+        "박진영",
+        "갓세븐",
+        "유퀴즈",
+        "유퀴즈온더블럭",
+        "박진영근황",
+        "100일의거짓말",
+        "박진영콘서트"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "부산역에서 탄 지하철, 손에 들린 책",
+          "body": "갓세븐 박진영은 부산 지하철에서 책을 세 쪽 읽었다고 했습니다. 무선 이어폰 배터리가 떨어져 편의점에서 산 줄 이어폰을 끼고 있던 날이었습니다. 12월 3일 공개된 tvN ‘유 퀴즈 온 더 블럭’ 선공개에서 유재석이 사진 속 사연을 묻자, 박진영이 웃으며 내놓은 답입니다."
+        },
+        {
+          "heading": "유재석 앞에서 다시 춘 갓세븐의 ‘하지하지마’",
+          "body": "12월 3일 ‘유 퀴즈 온 더 블럭’ 제작진이 공개한 박진영의 또 다른 모습은 갓세븐의 ‘하지하지마’를 추는 장면입니다. 부산 지하철 이야기를 꺼낸 자리에서 이번에는 가수로 익힌 안무를 보여줬습니다. 372회 예고에는 박진영과 함께 장혁도 이름을 올렸습니다. 본방송은 12월 9일 수요일 오후 8시 45분, tvN에서 볼 수 있습니다."
+        },
+        {
+          "heading": "박진영 기본 정보와 갓세븐 데뷔",
+          "body": "박진영은 1994년 9월 22일생으로, 2026년 12월 5일 현재 만 32세입니다. 배우로 처음 인사한 작품은 2012년 1월 KBS에서 방송한 ‘드림하이 2’였습니다. 2014년에는 보이그룹 갓세븐으로 데뷔했습니다. ‘유 퀴즈’에서 춘 ‘하지하지마’도 멤버들과 함께 활동하던 시절의 곡입니다."
+        },
+        {
+          "heading": "검은 정장 차림의 김태웅, 촬영이 끝나던 날",
+          "body": "김태웅의 옷차림은 포스터 촬영 때부터 단정했습니다. 박진영은 머리를 뒤로 넘기고 흰 셔츠에 짙은 조끼와 넥타이를 맞췄습니다. 회색 배경 앞에서 혼자 촬영할 때는 그 위에 재킷까지 갖춰 입었습니다. 김유정과 함께 서는 순서에는 코트를 입은 상대 배우와 초록색 배경 앞에서 서로 얼굴을 마주 봤습니다."
+        },
+        {
+          "heading": "12월 무대는 도쿄로, 첫 솔로 콘서트 ‘CODE#’",
+          "body": "가수 박진영의 첫 솔로 콘서트 투어 이름은 ‘CODE#’입니다. 일본 공연은 11월 15일 오사카에 이어 12월 20일 일요일 도쿄로 이어집니다. 도쿄 공연장은 젭 다이버시티 도쿄입니다. 일본 공식 팬클럽이 공지한 입장 시각은 현지 시간 오후 5시, 공연 시작은 오후 6시입니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-05T13:18:23.444Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:8e9117184afccfa1f5bc0fc72ac6bb03257f82aa5edcf4a7de1c2dbcdeb2d3cf"
+    },
+    {
+      "id": "naver:tnsqo1126:224504944180",
+      "logNo": "224504944180",
+      "title": "부산 부평깡통시장 먹거리, 야시장 시간과 주차요금",
+      "url": "https://blog.naver.com/tnsqo1126/224504944180",
+      "publishedAt": "2026-12-05T03:11:35.000Z",
+      "dateLabel": "2026. 12. 5.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요. 부산 부평깡통시장은 낮에 어묵 가게를 둘러보고, 저녁에는 철판 앞에서 갓 구운 꼬치를 맛볼 수 있는 곳이에요. 불 위에서 꼬치를 굽는 부평깡통야시장 매대 · 2024년, ㈜써머트리 제작 · 부산광역시·부산관광공사 낮에 가면 뭘 먹을까요? 따뜻한 국물로 시작하고 싶다면 어묵 골목부터 들러 보세요. 낮 시장의 안내 시간은 오전 8시부터 저녁 8시까지예요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDVfMTI5/MDAxNzk2NDQwMjQyMDk0.DC-yqoV4Y6hY7WyuhW4tmZwTfQ_8ScnVyS6QFwe4N-4g.7RHBujFDnunXw_sK8HSWvZA4-b7fuSZrGfE_P_uPub4g.PNG/02-004047.png?type=s3",
+      "tags": [
+        "부평깡통시장",
+        "부평깡통야시장",
+        "부산시장먹거리",
+        "부평공영주차장",
+        "부산물떡",
+        "부산여행"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224504761746",
       "logNo": "224504761746",
@@ -172,7 +252,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 오늘은 합천 해인사에서 평일에 하룻밤 묵는 여행이에요. 해인사 주중 휴식형은 오후 두 시에 짐을 풀고, 다섯 시가 조금 지나면 저녁 공양을 먹습니다. 늦게 도착해 잠만 자는 여행과는 하루의 리듬이 달라요. 이곳에서 하룻밤을 보내려면 내게 맞는 방과 첫날 도착 시각을 함께 정하는 게 좋습니다. 혼자 조용히 쉴 방도 있고 친구나 가족끼리 묵는 온돌방도 있어요.…",
+      "summary": "안녕하세요. 오늘은 합천 해인사에서 평일에 하룻밤 묵는 여행이에요. 가야산 원당암 · 1971년, 셀수스협동조합 혼자 갈 때와 둘이 갈 때, 어떤 방이 맞을까요? 다인실과 전용 방사, 성인 1인 참가비 다인실은 성인 한 사람에 7만 원, 혼자 쓰는 방은 10만 원이에요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTc0/MDAxNzk2MzUzODAwNDYx.unQnPrdUOubwkJIEsMWF0u-2rEcDt8tCKikpguIZP-Ug.MKVMYJNwTm6RjKIjGxdMyBeu71jlrzF1eRwM7eLMOY4g.PNG/00-cover.png?type=s3",
       "tags": [
         "해인사템플스테이",
@@ -355,7 +435,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 오늘은 남산서울타워에서 서울 야경을 보고 싶은 분들을 위해, 산 아래에서 전망대 창가까지 가는 길을 차근차근 짚어볼게요. 남산에 도착하는 시각과 전망대에 들어가는 시각은 달라요. 12월 평일에는 밤 10시, 주말과 공휴일에는 밤 10시 30분까지 전망대에 입장해야 합니다.…",
+      "summary": "안녕하세요. 오늘은 남산서울타워에서 서울 야경을 보고 싶은 분들을 위해, 산 아래에서 전망대 창가까지 가는 길을 차근차근 짚어볼게요. 나뭇가지 사이로 보이는 N서울타워 · 2025년 4월 미 육군 Alaura Lucas 전망대와 케이블카, 표는 몇 장 사야 할까요? 남산 성벽 너머 N서울타워와 전망대 마지막 입장 시각 케이블카는 산 위로 올라가는 교통수단이고 전망대는 타워…",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMDNfNyAg/MDAxNzk2MjY3NjIzNjkw.vb7J4GOCKGKq1VMwV1DLsnS0dU6Fv_-sFLD3gwbX2OQg.5zAayHp6dthnDyJZCW9elIx0KVtooU7zCVYRYyYK1hMg.PNG/00-cover.png?type=s3",
       "tags": [
         "남산서울타워",
@@ -537,7 +617,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 오늘은 부산 자갈치시장에서 횟감을 고르고 회 한 접시를 먹기까지, 처음 가는 분이 궁금해할 이야기를 들려드릴게요. 부산 중구 남포동 바닷가에는 바깥 좌판과 현대화시장 건물이 나란히 있어요. 회를 먹으러 왔다면 먼저 건물 1층으로 들어가세요. 횟감을 파는 곳은 1층이고, 자리를 잡고 회를 먹는 회센터는 2층입니다.…",
+      "summary": "안녕하세요. 오늘은 부산 자갈치시장에서 횟감을 고르고 회 한 접시를 먹기까지, 처음 가는 분이 궁금해할 이야기를 들려드릴게요. 자갈치시장의 수산물 좌판 · 부산광역시 1층에서 횟감을 고를 때 무엇을 물어볼까요? 자갈치시장 1층 수산물시장과 2층 회센터 먼저 가격표가 한 마리 기준인지, 1kg 기준인지 확인하세요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMjM2/MDAxNzk2MTgxMDU1NDEy.g8Uy6Dw2vWEVQBoa936WnaWRWX0CDtRWkMJUgZWMHLQg.avqjZmAya_RmBP3rItpMgTnqF4muatLLGqs6XBfD5TEg.PNG/00-cover.png?type=s3",
       "tags": [
         "부산자갈치시장",
@@ -773,7 +853,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 경주 불국사에서 저녁 탑돌이를 하고 이튿날 아침 석굴암까지 다녀오는 1박 2일 여행이에요. 이번 겨울에 ‘불국사 천년의 향기’를 신청한다면 먼저 달력의 연도를 보세요. 12월 1일 기준으로 올해 12월에는 선택할 수 있는 시작일이 없었어요. 내년 1월에는 2일, 23일, 30일을 선택할 수 있었습니다.…",
+      "summary": "안녕하세요. 경주 불국사에서 저녁 탑돌이를 하고 이튿날 아침 석굴암까지 다녀오는 1박 2일 여행이에요. 불국사 연화교와 칠보교 · 1971년, 셀수스협동조합 어느 날짜와 요금표를 봐야 할까요? 저녁에는 불국사에서 탑을 돌고, 다음 날 아침에는 토함산 숲길과 석굴암으로 향해요. 이번 겨울에 ‘불국사 천년의 향기’를 신청한다면 먼저 달력의 연도를 보세요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjEyMDFfNzYg/MDAxNzk2MTE0ODgwNzc0.Ldz75v-te-78wi-4ZZANdQYjJFHoSjyWWtzPffoNqdwg.dRX5K8_3nxgp9etH4WispDYJqGbxSx2LyA9hOABF_AMg.PNG/00-cover.png?type=s3",
       "tags": [
         "불국사템플스테이",
@@ -1052,7 +1132,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 전주한옥마을에서 저녁까지 머무실 건가요? 오목대에서 제4공영주차장으로 돌아가는 셔틀은 오후 6시 30분이 막차예요. 저녁 식사 뒤에도 걷고 싶다면 마을 가까운 제1·2·3공영주차장이 편합니다. 반대로 낮에 도착해 한두 골목만 돌아볼 때는 무료 주차장에서 셔틀을 타고 오목대 쪽으로 들어갈 수 있어요.…",
+      "summary": "안녕하세요. 전주한옥마을에서 저녁까지 머무실 건가요? 오목대에서 제4공영주차장으로 돌아가는 셔틀은 오후 6시 30분이 막차예요. 저녁 식사 뒤에도 걷고 싶다면 마을 가까운 제1·2·3공영주차장이 편합니다. 전주한옥마을의 기와지붕 · 한국관광공사, 2016년 저녁까지 머문다면 어디에 주차할까요? 공영주차장 세 곳은 같은 요금, 제4주차장은 오목대까지 셔틀로 연결됩니다.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjExMjhfMjc5/MDAxNzk1ODM1NTE5MTM5.4CZNySY37BwFuyz8KyhjuA2jjnyr6KkPqztoroHUdO8g.2y9iUfFXfCdMQJF-8NMWfHFqmd-pMSuNsApru1IdgkIg.PNG/00-cover.png?type=s3",
       "tags": [
         "전주한옥마을",
@@ -1230,7 +1310,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요. 오늘은 서울 종로5가에서 빈대떡 한 접시를 먹기 좋은 광장시장으로 가요. 일요일에도 전을 부치는 먹자골목과 저녁이면 먼저 문을 닫는 포목점은 같은 시장 안에 있습니다. 간식만 먹을지, 옷감과 구제의류까지 구경할지에 따라 알맞은 방문 시간이 달라요. 종로에서 전통시장 음식을 맛보고 싶은 분께 고른 한 곳입니다.…",
+      "summary": "안녕하세요. 오늘은 서울 종로5가에서 빈대떡 한 접시를 먹기 좋은 광장시장으로 가요. 서울 종로 광장시장 빈대떡 빈대떡과 모둠전, 어떻게 주문할까요? 먹자골목·일반 상가·구제상가 영업시간 빈대떡의 바탕은 간 녹두입니다. 반죽에 채소를 섞어 기름 두른 철판에 도톰하게 부치면 가장자리가 먼저 익고 가운데는 두께가 남아요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjExMjdfMTQ0/MDAxNzk1NzQ5MjQ5NDQw.fuKwcoxeGOOuWAP3bDa4twq5fTFCoQrbcWegg3VEvvog.UHnFOOky83rvVmtytfxoj_5KnYf8Ik27CI68q4UCIX4g.PNG/00-cover.png?type=s3",
       "tags": [
         "광장시장",
@@ -1359,7 +1439,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 서울 종로에 있는 창덕궁에서 전각과 후원을 둘러보는 방법을 소개해요. 돈화문 보수 공사 기간에는 금호문으로 들어가요. 전각은 일반 관람권으로 둘러볼 수 있고, 후원은 별도 관람권에 적힌 회차에 입장해요. 후원까지 볼 계획이라면 금호문에서 후원 입구까지 걷는 시간도 일정에 넣어 두세요.…",
+      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 서울 종로에 있는 창덕궁에서 전각과 후원을 둘러보는 방법을 소개해요. 서울 창덕궁 금호문은 어떻게 찾아가나요? 금호문에서 전각과 후원으로 2026년 11월에는 돈화문 보수 공사로 금호문에서 입장했어요. 안국역 3번 출구에서 율곡로를 따라 창덕궁 방면으로 가면 금호문 표지가 보입니다. 주소는 서울 종로구 율곡로 99예요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjExMjZfMjY0/MDAxNzk1NjYzNjQ4MjEw.6DWvVsgYCGFVwMEM3_ZmzCyX82Epl0w95AsW-5xgKo0g.nfjgzf77PeXoF-FaZE66hB3pGL38WBB33ZIelcYPlcIg.PNG/00-cover.png?type=s3",
       "tags": [
         "창덕궁",
@@ -1534,7 +1614,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 서울 종로에서 늦가을에 걸어 보기 좋은 경복궁을 소개해요. 11월에는 오후 4시에 입장이 마감돼요. 처음 방문한다면 광화문에서 근정전으로 들어가 경회루 연못까지 걸어보세요. 궁궐의 큰 마당과 물가 풍경을 한 번에 볼 수 있는 동선이에요. 서울 종로의 궁궐 나들이 한 곳을 소개해요. 서울 경복궁 1.…",
+      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 서울 종로에서 늦가을에 걸어 보기 좋은 경복궁을 소개해요. 서울 경복궁 어느 역에서 내려야 광화문이 가깝나요? 경복궁 11월 낮 관람시간과 입장료 지하철 3호선 경복궁역 5번 출구에서 궁까지 걸어서 약 2분이에요. 광화문 앞에서 궁의 정면을 보고 들어가려면 5호선 광화문역 2번 출구를 이용해도 좋아요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjExMjJfNjMg/MDAxNzk1MzE3MDg1MDAy.8owcw62QiG9MNvuN1TwgXwJsBoKmgKLcv53fho7wdCMg.MJ_NgnCleVHOtYi1V5uvyTmPc9jjXuxLCTFeJJTvqz8g.PNG/00-cover.png?type=s3",
       "tags": [
         "경복궁",
@@ -1955,7 +2035,7 @@
       "category": "archive",
       "categoryLabel": "기록",
       "sourceCategoryNo": "119",
-      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 삼각지역에서 걸어갈 수 있는 용산 전쟁기념관을 소개해요. 날이 쌀쌀한 11월에는 실내 전시를 중심으로 둘러보기 좋아요. 전쟁의 흐름을 살펴볼 수 있는 상설 전시와 추모 공간이 한곳에 있습니다. 삼각지역에서 걸어서 갈 수 있는 서울 실내 나들이 장소예요. 서울 용산 전쟁기념관 1.…",
+      "summary": "안녕하세요, 쑨쑨배입니다. 오늘은 삼각지역에서 걸어갈 수 있는 용산 전쟁기념관을 소개해요. 서울 용산 전쟁기념관 삼각지역에서 어디로 가나요? 삼각지역에서 걸어서 만나는 역사 전시 목적지는 서울 용산구 이태원로 29예요. 6호선 삼각지역 12번 출구에서 걸어서 약 3분이 걸립니다. 주말에는 주차장이 혼잡해 지하철로 오면 편해요.…",
       "image": "https://blogthumb.pstatic.net/MjAyNjExMjFfODYg/MDAxNzk1MjMwNjYwMTI5.C89LE3wQYCBzk61JEb0VwOJryLlAAZheG6twsrnLnhgg.862-W9zXLX192gQvBw7UUyHJ-cl1KzqSZ5V9vr0FNqUg.PNG/00-cover.png?type=s3",
       "tags": [
         "용산전쟁기념관",
