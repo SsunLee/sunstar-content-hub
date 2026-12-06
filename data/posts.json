@@ -4,15 +4,95 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-05T21:53:43.752Z",
-  "expectedPublicCount": 1683,
-  "total": 1683,
+  "generatedAt": "2026-12-06T03:14:45.292Z",
+  "expectedPublicCount": 1685,
+  "total": 1685,
   "counts": {
-    "entertainment": 479,
+    "entertainment": 480,
     "stocks": 244,
-    "archive": 960
+    "archive": 961
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224505900517",
+      "logNo": "224505900517",
+      "title": "12월 부산 태종대 나들이, 무료 순환버스 타는 법과 영도등대 관람시간",
+      "url": "https://blog.naver.com/tnsqo1126/224505900517",
+      "publishedAt": "2026-12-06T03:14:34.000Z",
+      "dateLabel": "2026. 12. 6.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요. 쑨쑨배예요. 오늘은 부산 태종대에서 바다를 보고 영도등대까지 걷는 길을 소개할게요. 12월에는 다누비열차 대신 무료 순환버스가 전망대와 등대 정류장을 이어요. 승차권은 현장에서 선착순으로 받습니다. 버스가 쉬는 화요일에도 등대는 문을 열어요. 걷고 싶은 거리와 방문 요일에 따라 출발 시간을 다르게 잡으면 좋습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTc2/MDAxNzk2NTI2NzgzMzg5.surbssuP9l6yNOPNf_10fg8n12bYXQnDzNmooUcQT04g.pWrjyjzC4CuPopRga1T4bb10bEdxfs2pVmqsWdxsFLgg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "태종대",
+        "부산여행",
+        "영도등대",
+        "태종대순환버스",
+        "부산나들이",
+        "태종대주차장"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224505724165",
+      "logNo": "224505724165",
+      "title": "‘신의 구슬’ 안보현은 왜 야별초를 이끌까? 백결과 최구의 첫 만남, 2회 방송 시간",
+      "url": "https://blog.naver.com/tnsqo1126/224505724165",
+      "publishedAt": "2026-12-05T23:22:46.000Z",
+      "dateLabel": "2026. 12. 6.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "샤넬 포토콜에서 손하트를 보이는 안보현 1258년, 궁궐을 지키던 백결이 육지로 향한 이유 안보현이 맡은 백결은 황녀 왕희와의 관계로 황제의 노여움을 산 뒤 관음보주 호송대의 지휘관이 됩니다. 12월 5일 시작한 JTBC 토일드라마 ‘신의 구슬’에서 그와 한길을 가게 된 사람은 이성민이 연기하는 별초장 최구입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTM5/MDAxNzk2NTEyODkzMTE4.nw_QkTQYE3MElfWNyOzrrSbhfnr6qwzxEy6IzDNL1q0g.XEaSvcwi3VdLTvoBl97a9ezV6xL7XKpM0QTkUq9jcmUg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "신의구슬",
+        "안보현",
+        "백결",
+        "이성민",
+        "최구",
+        "신의구슬등장인물",
+        "신의구슬방송시간"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "1258년, 궁궐을 지키던 백결이 육지로 향한 이유",
+          "body": "안보현이 맡은 백결은 황녀 왕희와의 관계로 황제의 노여움을 산 뒤 관음보주 호송대의 지휘관이 됩니다. 12월 5일 시작한 JTBC 토일드라마 ‘신의 구슬’에서 그와 한길을 가게 된 사람은 이성민이 연기하는 별초장 최구입니다. 궁궐에서 황제를 지키던 젊은 장수와 병사들 사이에서 잔뼈가 굵은 무사는 첫 만남부터 상대를 탐탁지 않게 여깁니다."
+        },
+        {
+          "heading": "호송대의 지휘관은 백결, 병사들이 믿는 무사는 최구",
+          "body": "야별초는 무인들이 선망하는 정예 부대입니다. 외적과 싸워 온 한편, 극 중에서는 권력을 지키기 위해 백성들을 억누르는 일에도 동원됐습니다. 백결이 야별초를 마다하고 견룡군을 택한 배경입니다. 무신정권을 다시 세우려는 세력에 아버지 백차승이 몸담고 있어, 백결에게는 어느 편에 서느냐가 가족 안에서도 예민한 문제입니다."
+        },
+        {
+          "heading": "안보현 기본 정보와 팬들이 ‘히야’ 개봉일을 기념하는 이유",
+          "body": "안보현은 1988년 5월 16일생으로, 2026년 12월 기준 만 38세입니다. 부산체육중학교와 부산체육고등학교에서 복싱을 했습니다. 2007년 서울컬렉션 모델로 무대에 섰고, 2014년 드라마 ‘골든 크로스’에도 출연했습니다. ‘태양의 후예’에서는 알파팀 대원으로 얼굴을 알렸습니다. 당시 인터뷰에서 그는 동료 배우들과 함께 훈련하고 군가도 익혔던 일을 떠올렸습니다."
+        },
+        {
+          "heading": "유도 관장 남은기와 형사 진이수를 지나 첫 사극 주연으로",
+          "body": "안보현이 앞서 연기한 운동선수 중에는 tvN ‘그녀의 사생활’의 남은기가 있습니다. 유도 국가대표로 올림픽 은메달까지 땄지만 은퇴한 뒤에는 동네 아이들을 가르치는 체육관 관장입니다. 직업부터 달랐던 영화 ‘악마가 이사왔다’에선 임윤아가 연기한 선지를 새벽마다 돌보는 아르바이트를 맡았습니다. 그때의 길구는 이웃집에 이사 온 선지에게 먼저 반하고, 그 뒤에야 선지 가족이 간직한 비밀을 알게 되는 청년입니다."
+        },
+        {
+          "heading": "칸에서 먼저 만난 백결, 12월 6일 2회는 밤 10시 30분",
+          "body": "백결과 왕희는 국내 첫 방송 전인 지난 4월 프랑스 관객을 먼저 만났습니다. 제9회 칸 국제 시리즈 페스티벌의 한국 시리즈 행사에 정대윤 감독, 정현민 작가, 안보현과 수현이 함께 이름을 올렸습니다. 당시 현지 프로그램에는 ‘신의 구슬’의 영문 제목이 ‘Sacred Jewel’로 실렸고, 60분 분량의 상영과 제작진·배우가 함께하는 대화가 마련됐습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-06T03:14:45.292Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:eaf863bee7e410125963dc7d5d9ae1fa166088fca6732523fcd5831f458d7aa4"
+    },
     {
       "id": "naver:tnsqo1126:224505468272",
       "logNo": "224505468272",
