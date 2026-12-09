@@ -4,15 +4,114 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-09T04:46:14.720Z",
-  "expectedPublicCount": 1697,
-  "total": 1697,
+  "generatedAt": "2026-12-09T20:53:22.457Z",
+  "expectedPublicCount": 1699,
+  "total": 1699,
   "counts": {
-    "entertainment": 486,
-    "stocks": 247,
+    "entertainment": 487,
+    "stocks": 248,
     "archive": 964
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224510425921",
+      "logNo": "224510425921",
+      "title": "펩트론 지분 5.08% 공시, 삼성자산운용 고객계정에서 실제 늘어난 주식은?",
+      "url": "https://blog.naver.com/tnsqo1126/224510425921",
+      "publishedAt": "2026-12-09T13:28:59.000Z",
+      "dateLabel": "2026. 12. 9.",
+      "category": "stocks",
+      "categoryLabel": "주식",
+      "sourceCategoryNo": "109",
+      "summary": "본문 이해를 돕기 위한 연출 이미지입니다. 삼성자산운용이 보고한 118만 주는 누구의 계정에 있을까요 삼성자산운용은 12월 2일 기준 펩트론 주식 118만 5,286주를 보유했다고 12월 4일 공시했습니다. 의결권 있는 발행주식의 5.08%입니다. 이 주식은 모두 고객계정에 들어 있습니다. 보고서에는 기존 보유분이 116만 2,235주로 나옵니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMzcg/MDAxNzk2ODIyOTA1NjI3.PtVckc3_WwQE8Day7PZF5HaJuz8Cfnhak8t3_lYOZG4g.SuUg8jXLnCr4BZcuzFlqx-BeAhm-GhZ4TRu41JmhXMwg.PNG/hero.png?type=s3",
+      "tags": [
+        "펩트론",
+        "삼성자산운용",
+        "대량보유보고",
+        "고객계정",
+        "ETF설정해지"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "삼성자산운용이 보고한 118만 주는 누구의 계정에 있을까요",
+          "body": "삼성자산운용은 12월 2일 기준 펩트론 주식 118만 5,286주를 보유했다고 12월 4일 공시했습니다. 의결권 있는 발행주식의 5.08%입니다. 이 주식은 모두 고객계정에 들어 있습니다. 보고서에는 기존 보유분이 116만 2,235주로 나옵니다. 12월 2일 ETF 설정과 해지로 순증한 물량은 2만 3,051주입니다."
+        },
+        {
+          "heading": "4.98%에서 5.08%가 된 계산",
+          "body": "보유비율의 분모는 펩트론의 의결권 있는 발행주식 2,331만 7,350주입니다. 기존 보유 수량을 이 분모로 나누면 약 4.9844%입니다. ETF 설정과 해지를 반영한 수량으로 다시 계산하면 약 5.0833%입니다. 마지막 수치를 소수 둘째 자리까지 반올림하면 공시 표지의 5.08%가 됩니다."
+        },
+        {
+          "heading": "12월 2일의 보유량과 12월 9일의 주가",
+          "body": "보유량을 확인할 때 기준이 되는 날은 12월 2일입니다. 보고 의무가 발생한 날과 보고서 작성 기준일이 이날로 같습니다. 전자공시 접수일은 이틀 뒤인 12월 4일입니다. 뒤늦게 공시를 읽더라도 접수일에 그 수량을 취득했다고 읽으면 실제 변동일과 어긋납니다."
+        },
+        {
+          "heading": "펩트론에 들어온 돈은 어느 자료에서 확인할까요",
+          "body": "삼성자산운용의 대량보유 보고서에는 주주 쪽에서 주식을 얼마나 보유했는지가 나옵니다. 펩트론이 사업으로 얼마를 벌었는지는 회사의 재무제표에서 확인할 수 있습니다. 2026년 1월부터 9월까지 펩트론의 별도 기준 매출은 약 44억 2,400만 원, 영업손실은 약 207억 2,000만 원이었습니다. 같은 기간 영업활동으로 순유출된 현금은 약 112억 9,000만 원이었습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-09T20:53:22.457Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:1f105c39730d8f327daeb9193a2875d2a3ba68acfc8c5aef0111f72209cc3de9"
+    },
+    {
+      "id": "naver:tnsqo1126:224510145706",
+      "logNo": "224510145706",
+      "title": "뉴진스 해린 근황, 혜인과 해외 송캠프에서 준비한 2027년 새 앨범",
+      "url": "https://blog.naver.com/tnsqo1126/224510145706",
+      "publishedAt": "2026-12-09T08:55:11.000Z",
+      "dateLabel": "2026. 12. 9.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "해린과 혜인이 함께 만드는 새 앨범 뉴진스 해린이 혜인과 함께 2027년 상반기 새 앨범으로 돌아옵니다. 소속사 어도어는 12월 8일 두 사람이 앨범을 만들기 시작할 때부터 참여했고, 해외 송캠프에서도 곡 작업을 이어 왔다고 밝혔습니다. 두 사람이 해외에서 참여한 송캠프는 음악가들이 모여 곡을 만드는 자리입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMDlfNTQg/MDAxNzk2ODA2NDUxMjM4.RlleN4eoSyGT6at7T0D2I8F0GZrAOWDiWcqhH155vaQg.M8kh3od_bo5VN5OPcgGnWXVQ07fS6o-dg3pga6erTEEg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "뉴진스",
+        "해린",
+        "혜인",
+        "뉴진스컴백",
+        "해린근황",
+        "뉴진스새앨범"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "해린과 혜인이 함께 만드는 새 앨범",
+          "body": "뉴진스 해린이 혜인과 함께 2027년 상반기 새 앨범으로 돌아옵니다. 소속사 어도어는 12월 8일 두 사람이 앨범을 만들기 시작할 때부터 참여했고, 해외 송캠프에서도 곡 작업을 이어 왔다고 밝혔습니다."
+        },
+        {
+          "heading": "해린이 꼽았던 혜인의 랩 한 소절",
+          "body": "두 사람이 서로의 음악을 어떻게 듣는지 엿볼 수 있는 일화도 있습니다. 2023년 미니 2집 ‘겟 업(Get Up)’을 냈을 때 멜론이 멤버들에게 ‘슈퍼 샤이(Super Shy)’에서 가장 좋아하는 대목을 물었습니다. 해린이 고른 건 혜인의 랩이었습니다. 리듬과 멜로디를 살려 부르는 방식이 잘 어울린다는 이유였습니다."
+        },
+        {
+          "heading": "해린 기본 정보와 도쿄돔에서 선보인 솔로 무대",
+          "body": "해린은 2006년 5월 15일생으로 이번 발표일 기준 만 20세입니다. 2022년 7월 뉴진스의 ‘어텐션(Attention)’ 뮤직비디오로 처음 팬들과 만났습니다. 그해 8월 나온 첫 미니앨범에는 ‘하이프 보이(Hype Boy)’와 ‘쿠키(Cookie)’도 함께 실렸습니다."
+        },
+        {
+          "heading": "잠실의 흰 카디건, 강남의 검은 드레스",
+          "body": "해린은 디올이 2023년 주얼리와 패션, 뷰티 분야 앰배서더로 발표한 뒤 여러 차례 행사에 참석했습니다. 2024년 12월 포토월에서는 긴 머리를 한쪽으로 땋아 내리고 검은 옷을 입었습니다. 카메라를 향해 손을 흔들다가 두 손을 모아 하트를 만들어 보이기도 했습니다."
+        },
+        {
+          "heading": "네 사람이 함께한 여름 이후 달라진 활동 계획",
+          "body": "올해 7월 22일 데뷔 4주년에 공개한 ‘2026 서머 오브 뉴진스’에는 민지, 하니, 해린, 혜인이 함께 출연했습니다. 단체 필름에 이어 멤버별 영상도 나왔습니다. 해린은 8월 마리끌레르 코리아가 공개한 9월호 표지에서도 팬들을 만났습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-09T20:53:22.457Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:e968f9d4f6c81d47bbf6afdb0109ace14dc5b953809e7ece2bc2cb8f32a8cfec"
+    },
     {
       "id": "naver:tnsqo1126:224509701410",
       "logNo": "224509701410",
