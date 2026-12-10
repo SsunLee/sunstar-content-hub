@@ -4,15 +4,146 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-09T20:53:22.457Z",
-  "expectedPublicCount": 1699,
-  "total": 1699,
+  "generatedAt": "2026-12-10T10:22:56.315Z",
+  "expectedPublicCount": 1702,
+  "total": 1702,
   "counts": {
-    "entertainment": 487,
+    "entertainment": 489,
     "stocks": 248,
-    "archive": 964
+    "archive": 965
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224511445075",
+      "logNo": "224511445075",
+      "title": "뉴진스 민지 연기 도전, 첫 드라마로 거론된 ‘서울예전’에 어도어가 한 말",
+      "url": "https://blog.naver.com/tnsqo1126/224511445075",
+      "publishedAt": "2026-12-10T08:53:39.000Z",
+      "dateLabel": "2026. 12. 10.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "‘서울예전’ 출연 보도에 돌아온 답 뉴진스 민지가 연기에 도전합니다. 첫 드라마로 ‘서울예전’이라는 이름이 나왔지만, 12월 9일 소속사 어도어는 민지의 출연이 결정된 작품은 아직 없다고 밝혔습니다. 어도어가 민지의 연기 소식을 처음 알린 날은 12월 8일입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjEx/MDAxNzk2ODkyNzU4OTgz.F5_z5PjV9mAy-O1HkuqqQowVQfXWlBIKtLJbYtu4vuog.PL1hE2hqtB2U12sr9ANOCt5RAhG_MOYag7URHV7Mtvsg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "뉴진스",
+        "민지",
+        "뉴진스민지",
+        "민지연기도전",
+        "서울예전",
+        "어도어"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "‘서울예전’ 출연 보도에 돌아온 답",
+          "body": "뉴진스 민지가 연기에 도전합니다. 첫 드라마로 ‘서울예전’이라는 이름이 나왔지만, 12월 9일 소속사 어도어는 민지의 출연이 결정된 작품은 아직 없다고 밝혔습니다."
+        },
+        {
+          "heading": "팬이 연기와 진행 중 하나를 골라 달라고 했을 때",
+          "body": "민지는 데뷔 이듬해에 이미 비슷한 질문을 받았습니다. 2023년 2월 엘르 코리아 인터뷰에서 팬이 앞으로 도전할 일로 연기와 방송 진행 중 어느 쪽을 고르겠느냐고 물었습니다. 민지는 연기를 골랐습니다. 당시에는 진행을 최근에 해 봤으니 이번에는 해 보지 않은 쪽을 택하고 싶다고 했습니다."
+        },
+        {
+          "heading": "민지 기본 정보와 데뷔 4주년 필름의 첫 장면",
+          "body": "민지는 2004년 5월 7일생으로, 2026년 12월 기준 만 22세입니다. 뉴진스는 2022년 7월 22일 ‘어텐션’ 뮤직비디오를 먼저 공개하며 데뷔했습니다. 꼭 4년 뒤인 올해 7월 22일, 같은 팀 이름으로 공개한 기념 필름에서도 민지가 첫 장면을 열었습니다."
+        },
+        {
+          "heading": "도쿄돔 첫날, 자기 교복을 입고 부른 ‘무희’",
+          "body": "민지가 혼자 관객 앞에 섰던 무대로는 2024년 6월 도쿄돔 팬미팅이 있습니다. 그날 고른 노래는 일본 가수 바운디의 ‘무희’였습니다. 무대에서 교복을 입으면 어떻겠냐는 제안은 스타일링 팀에서 먼저 나왔습니다. 그중에서도 본인이 학교에 다닐 때 입던 교복을 꺼낸 건 민지의 선택이었습니다."
+        },
+        {
+          "heading": "잠실 마운드에 오르기 전",
+          "body": "그해 10월 2일에는 서울 잠실야구장을 찾았습니다. 두산 베어스와 KT 위즈의 와일드카드 결정전 1차전에서 시구를 맡은 날입니다. 민지는 어릴 때부터 응원한 두산의 유니폼을 입었습니다. 실내 연습장에선 두 손을 모아 글러브를 들고 자세를 익혔고, 관중 앞에서는 모자를 눌러쓴 채 마이크를 받아 인사했습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-10T10:22:56.315Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:1b300975a66af7abc90bd52bdbc80ab55f6f6eeb9571af5113fe8a87b89db2df"
+    },
+    {
+      "id": "naver:tnsqo1126:224511007425",
+      "logNo": "224511007425",
+      "title": "부산 홍법사 템플스테이, 1인실 가격과 12월 예약일·힐링채 가는 길",
+      "url": "https://blog.naver.com/tnsqo1126/224511007425",
+      "publishedAt": "2026-12-10T03:14:43.000Z",
+      "dateLabel": "2026. 12. 10.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 부산 홍법사에서 혼자 하룻밤 묵으려면 얼마가 들까요? 휴식형은 한 사람에 7만 원이고, 방을 혼자 쓰면 10만 원이에요. 둘이 함께 방을 쓰면 두 사람 합계가 14만 원이에요. 12월에는 크리스마스 당일과 토요일에도 선택할 수 있는 입소일이 있었어요. 새벽 예불과 아침 차담에 참여하고 싶은 분께 금정구 홍법사를 소개해요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMTg3/MDAxNzk2ODcyMzU2MDQ3.5wLDYugYBCkBFAWPXrvjxlAfd_ZkWgiPRz6wgBdIMk0g.ZAw20Hu2x3PhkY7s03N8ONjN0V4UYVXIt6cn-buZ2kMg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "홍법사",
+        "부산템플스테이",
+        "홍법사템플스테이",
+        "템플스테이1인실",
+        "홍법사셔틀버스"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224510722908",
+      "logNo": "224510722908",
+      "title": "‘가을 아침’ 박세완, 형사 나지언은 왜 수사에서 빠지기를 거부했을까",
+      "url": "https://blog.naver.com/tnsqo1126/224510722908",
+      "publishedAt": "2026-12-09T23:12:22.000Z",
+      "dateLabel": "2026. 12. 10.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "갈대밭에서 주저앉은 나지언 KBS 단막극 ‘가을 아침’에서 박세완이 맡은 형사 나지언은 일란성 쌍둥이 언니를 죽인 범인을 잡을 기회를 13년 동안 기다렸다. 비슷한 사건이 다시 벌어진 날, 강력반 팀장 박시열은 지언을 수사에서 뺀다. 지언이 가장 먼저 따져 물을 사람은 자신을 오래 지켜본 선배다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjk3/MDAxNzk2ODU3ODgzMTU3.FrCLZiqEUb1fVZzLL2DiG2rBWp0eAZ2csZCynMrJcG0g.S1IQsD74T2gFhaMzH-Jc-g4XMwFBz6d6ljis3ZExgiMg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "가을아침",
+        "박세완",
+        "나지언",
+        "사운드트랙",
+        "KBS드라마스페셜",
+        "이동하",
+        "이승룡"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "갈대밭에서 주저앉은 나지언",
+          "body": "KBS 단막극 ‘가을 아침’에서 박세완이 맡은 형사 나지언은 일란성 쌍둥이 언니를 죽인 범인을 잡을 기회를 13년 동안 기다렸다. 비슷한 사건이 다시 벌어진 날, 강력반 팀장 박시열은 지언을 수사에서 뺀다. 지언이 가장 먼저 따져 물을 사람은 자신을 오래 지켜본 선배다."
+        },
+        {
+          "heading": "박시열이 부른 후임, 윤초록",
+          "body": "이동하가 연기한 박시열은 강력반 팀장이자 지언의 선배다. 이승룡이 맡은 윤초록은 같은 팀 형사다. 두 동료가 지언을 대하는 방식은 꽤 다르다. 시열은 이번 일에 뛰어들었다가 지언이 그동안 쌓아 온 것마저 무너뜨릴까 걱정한다. 반면 초록은 자신이 지언 대신 배치된 사정을 모른 채 당사자에게 무슨 일이냐고 묻는다."
+        },
+        {
+          "heading": "박세완 기본 정보와 KBS 단막극 데뷔",
+          "body": "박세완은 1994년 9월 24일생으로, 2026년 12월 10일 기준 만 32세다. 소속사 아티스트컴퍼니가 데뷔작으로 꼽은 작품도 KBS 단막극이다. 2016년 ‘빨간 선생님’에서는 호기심 많은 여고생으로 등장했고, 10년 뒤 같은 방송사의 드라마스페셜에서는 팀장에게 자기 사건을 돌려 달라고 말하는 형사가 됐다."
+        },
+        {
+          "heading": "어린 세연의 말투, 미나의 걸음걸이",
+          "body": "박세완이 영화에서 한 인물의 과거를 맡은 적도 있다. 뮤지컬 영화 ‘인생은 아름다워’에서 현재의 세연은 염정아가, 동아리 선배 정우를 좋아하던 고교 시절 세연은 박세완이 연기했다. 정우 역은 옹성우다. 세연과 정우가 함께 춤추는 곡은 임병수의 ‘아이스크림 사랑’이다."
+        },
+        {
+          "heading": "양희은의 노래가 형사의 이야기로",
+          "body": "‘가을 아침’은 KBS 드라마스페셜 ‘사운드:트랙’의 여섯 번째 작품이다. 여덟 편의 단막극이 각각 한 곡에서 이야기를 시작한다. 설이나 작가와 김한슬 감독이 지언의 이야기와 함께 고른 노래는 양희은의 ‘가을 아침’이다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-10T10:22:56.315Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:f16efbb19025b9ea2654c80165960c7b3f5d779348dc5beef5596935fcace51a"
+    },
     {
       "id": "naver:tnsqo1126:224510425921",
       "logNo": "224510425921",
