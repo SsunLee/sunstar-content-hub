@@ -4,15 +4,41 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-11T23:25:53.165Z",
-  "expectedPublicCount": 1708,
-  "total": 1708,
+  "generatedAt": "2026-12-12T14:45:41.665Z",
+  "expectedPublicCount": 1709,
+  "total": 1709,
   "counts": {
     "entertainment": 492,
     "stocks": 250,
-    "archive": 966
+    "archive": 967
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224513386908",
+      "logNo": "224513386908",
+      "title": "부산 용두산공원 야경 코스, 부산타워 입장료와 광복로 트리 점등시간",
+      "url": "https://blog.naver.com/tnsqo1126/224513386908",
+      "publishedAt": "2026-12-12T03:12:48.000Z",
+      "dateLabel": "2026. 12. 12.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 남포동에서 저녁 약속이 있다면 용두산공원 위에서 만나는 건 어떠세요? 부산타워가 보이는 언덕길은 하루 종일 무료로 걸을 수 있어요. 해가 지면 아래쪽 광복로에 트리 조명이 켜져요. 저녁 한 번에 항구와 거리의 불빛을 함께 만나는 코스예요. 낮에 도착하면 공원 해설부터, 저녁에 도착하면 전망대부터 들러 보세요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMSAg/MDAxNzk3MDQ1MDc0NzEz.wzc-kOebJVGw-oL951jqvPd3HGUnJJsF2AHHoo1qXs8g.ykKu1PS9CAiVNbzGfjmEj3r2aAjYoCXX592KPor0uKEg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "용두산공원",
+        "부산타워",
+        "부산타워입장료",
+        "남포동야경",
+        "광복로트리축제"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224513206648",
       "logNo": "224513206648",
