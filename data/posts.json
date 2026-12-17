@@ -4,15 +4,42 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-16T05:56:50.703Z",
-  "expectedPublicCount": 1710,
-  "total": 1710,
+  "generatedAt": "2026-12-17T05:48:52.147Z",
+  "expectedPublicCount": 1711,
+  "total": 1711,
   "counts": {
-    "entertainment": 492,
+    "entertainment": 493,
     "stocks": 251,
     "archive": 967
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224519849159",
+      "logNo": "224519849159",
+      "title": "김설현, ‘천천히 강렬하게’ 민희가 되기까지...가수의 발성을 다시 배운 이유",
+      "url": "https://blog.naver.com/tnsqo1126/224519849159",
+      "publishedAt": "2026-12-17T00:35:48.000Z",
+      "dateLabel": "2026. 12. 17.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "민희는 어떤 인물일까요 넷플릭스 ‘천천히 강렬하게’에서 김설현은 가수를 꿈꾸는 민희를 연기합니다. 무대에 서는 인물을 준비하면서 그는 촬영 몇 달 전부터 다시 발성 연습을 시작했습니다. AOA 활동으로 노래와 무대를 경험했지만, 작품의 시대에 어울리는 소리를 찾기 위해 민요를 전공한 선생님에게 배우고 당시의 노래와 팝을 두루 불러 봤다고 합니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMTM4/MDAxNzk3NDY3NjcxNjk1.gt-BpS7LvpFhvxncg9KOr9I3sa_eATxoRudi4SUWEIEg.BUHiwOmPbQjT3oi1EEpu9Wd10JVnrfsMvGM-m1L9tFQg.JPEG/still01.jpg?type=s3",
+      "tags": [
+        "김설현",
+        "천천히강렬하게",
+        "민희",
+        "송혜교",
+        "넷플릭스",
+        "김설현민희"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224517723350",
       "logNo": "224517723350",
