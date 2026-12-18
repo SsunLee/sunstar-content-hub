@@ -4,15 +4,69 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-17T05:48:52.147Z",
-  "expectedPublicCount": 1711,
-  "total": 1711,
+  "generatedAt": "2026-12-18T12:41:25.868Z",
+  "expectedPublicCount": 1712,
+  "total": 1712,
   "counts": {
-    "entertainment": 493,
+    "entertainment": 494,
     "stocks": 251,
     "archive": 967
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224521912560",
+      "logNo": "224521912560",
+      "title": "리센느 메이 근황, 향수 브랜드 뮤즈 소식과 성수 팝업을 전한 메라디오",
+      "url": "https://blog.naver.com/tnsqo1126/224521912560",
+      "publishedAt": "2026-12-18T08:56:30.000Z",
+      "dateLabel": "2026. 12. 18.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "메라디오에서 이야기하는 메이 메이가 전한 향수 브랜드 소식 리센느 메이는 12월 8일 공식 유튜브 라이브 ‘메라디오’에서 팀을 뮤즈로 한 향수 브랜드가 나온다고 알렸습니다. 메이는 12월 17일부터 서울 성수동에서 팝업도 열린다고 전했습니다. 메이는 방송에서 향이 리센느의 콘셉트라고 소개했습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMThfMyAg/MDAxNzk3NTg0MTI3MjAz.hbzvhxNsZsFk83oZQGE_K-itPT_JtAMb_3eHF81_jjcg.RpteRWb4TG3Lbw5FVqhibELTH8cDuJDJxE3y3KnAsMUg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "리센느",
+        "메이",
+        "리센느메이",
+        "리센느향수",
+        "성수팝업",
+        "메라디오",
+        "디아더스테이지",
+        "RESCENE"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "메이가 전한 향수 브랜드 소식",
+          "body": "리센느 메이는 12월 8일 공식 유튜브 라이브 ‘메라디오’에서 팀을 뮤즈로 한 향수 브랜드가 나온다고 알렸습니다. 메이는 12월 17일부터 서울 성수동에서 팝업도 열린다고 전했습니다."
+        },
+        {
+          "heading": "성수 팝업은 언제 열릴까",
+          "body": "메이는 라이브에서 12월 17일부터 성수에서 팝업이 열린다고 말했습니다. 디 아더 스테이지 성수 팝업의 운영 기간은 12월 17일부터 27일까지입니다. 장소는 서울 성동구 연무장길 73에 있는 플레이엑스스튜디오입니다."
+        },
+        {
+          "heading": "네 가지 이름으로 만나는 향",
+          "body": "디 아더 스테이지가 소개한 네 가지 향의 이름은 ‘S♥METHING BERRY SPECIAL’, ‘NICE TO MEET ME’, ‘AFTERNOON TEASE’, ‘BED IDEA’입니다. 공식 사이트에는 네 향을 담은 10mL 네 개 구성의 세트도 올라와 있습니다."
+        },
+        {
+          "heading": "‘With’ 촬영 현장의 메이",
+          "body": "리센느는 11월 3일 ‘With’ 뮤직비디오를 공개했고, 11월 9일에는 촬영 비하인드도 선보였습니다. 메이는 야외 촬영지에서 짧은 머리에 체크무늬 겉옷을 걸치고 이야기를 나눴습니다."
+        },
+        {
+          "heading": "다섯 멤버가 함께할 첫 단독 콘서트",
+          "body": "리센느는 원이, 리브, 미나미, 메이, 제나로 구성된 다섯 명의 팀입니다. 2024년에 데뷔한 멤버들은 2027년 2월 19일부터 21일까지 서울 올림픽공원 올림픽홀에서 첫 단독 콘서트를 엽니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-18T12:41:25.868Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:b48b6c80222e71f668c44f5d431b8cbce45e9597164ea11a39339870b6444e4f"
+    },
     {
       "id": "naver:tnsqo1126:224519849159",
       "logNo": "224519849159",
