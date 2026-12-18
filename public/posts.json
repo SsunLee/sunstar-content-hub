@@ -4,15 +4,67 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-18T12:41:25.868Z",
-  "expectedPublicCount": 1712,
-  "total": 1712,
+  "generatedAt": "2026-12-18T23:42:29.629Z",
+  "expectedPublicCount": 1713,
+  "total": 1713,
   "counts": {
-    "entertainment": 494,
+    "entertainment": 495,
     "stocks": 251,
     "archive": 967
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224522442642",
+      "logNo": "224522442642",
+      "title": "‘천천히 강렬하게’ 공유, 동구를 위해 빠른 걸음과 거친 몸짓을 택한 이유",
+      "url": "https://blog.naver.com/tnsqo1126/224522442642",
+      "publishedAt": "2026-12-18T23:16:23.000Z",
+      "dateLabel": "2026. 12. 19.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "민자 곁에서 자란 동구 넷플릭스 시리즈 ‘천천히 강렬하게’에서 공유는 방민자의 오랜 친구 박동구를 연기합니다. 가진 것 없이 자란 두 사람은 생계를 위해 여러 일을 거친 뒤 음악 산업에 발을 들입니다. 공유는 생각보다 행동이 먼저 나가는 동구를 표현하기 위해 걸음과 움직임의 속도까지 고민했습니다. 동구는 어린 시절부터 민자와 크고 작은 일을 함께 겪은 친구입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMTlfMTE5/MDAxNzk3NjM1NzI4OTIx.nq8ZxCHM8pGq14AzUf62ROL8qYYWFFy_xpE_ELkBOeYg.9JPJXryqkSdUmaZXRbuMlqjCdyqtyyiF1XoFPFtLNeYg.JPEG/still01.jpg?type=s3",
+      "tags": [
+        "공유",
+        "천천히강렬하게",
+        "박동구",
+        "송혜교",
+        "넷플릭스",
+        "공유동구"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "민자 곁에서 자란 동구",
+          "body": "넷플릭스 시리즈 ‘천천히 강렬하게’에서 공유는 방민자의 오랜 친구 박동구를 연기합니다. 가진 것 없이 자란 두 사람은 생계를 위해 여러 일을 거친 뒤 음악 산업에 발을 들입니다. 공유는 생각보다 행동이 먼저 나가는 동구를 표현하기 위해 걸음과 움직임의 속도까지 고민했습니다."
+        },
+        {
+          "heading": "동구의 몸짓을 만든 준비",
+          "body": "공유는 미국 매체 타임과의 인터뷰에서 동구가 자신과는 정반대처럼 느껴졌다고 말했습니다. 동구는 생각하기 전에 행동하고 겉으로는 거칠지만 순수한 마음을 가진 사람이라고 설명했습니다. 불의 앞에서 물러서지 않는 인물이라는 이야기도 덧붙였습니다."
+        },
+        {
+          "heading": "음악 산업을 향한 두 친구의 길",
+          "body": "작품은 1960년대부터 1980년대까지 한국 연예계를 배경으로 합니다. 민자는 가난했던 어린 시절을 지나 음반 산업에서 기회를 찾습니다. 동구는 민자의 곁을 지키며 함께 여러 일을 경험합니다. 넷플릭스가 공개한 인물 소개에는 두 사람이 웨이터를 비롯한 일을 거쳐 신입 매니저로 성장하는 과정이 담겨 있습니다."
+        },
+        {
+          "heading": "공유와 이윤정 감독의 재회",
+          "body": "공유는 이윤정 감독과 ‘커피프린스 1호점’ 이후 다시 만났습니다. 넷플릭스는 이번 작품의 극본을 노희경 작가가, 연출을 이윤정 감독이 맡았다고 소개했습니다. 공유는 타임 인터뷰에서 긴 이야기를 끝까지 이끄는 데 많은 에너지가 필요하지만, 긴 호흡 덕분에 배역에 더 깊은 애정을 갖고 몰입할 수 있었다고 말했습니다."
+        },
+        {
+          "heading": "파트 2와 앞으로의 이야기",
+          "body": "‘천천히 강렬하게’는 2026년 12월 11일 첫 공개됐습니다. 타임의 공개 일정 안내에 따르면 1~8화에 이어 9~15화가 12월 18일 공개됐고, 마지막 7개 에피소드는 12월 25일 공개될 예정입니다. 작품은 총 22개 에피소드로 구성됩니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-18T23:42:29.629Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:569ec4d5430f22ae246e806ad0018b89540f164fe1b77d2052fb79c15a7b4620"
+    },
     {
       "id": "naver:tnsqo1126:224521912560",
       "logNo": "224521912560",
