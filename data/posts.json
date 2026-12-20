@@ -4,15 +4,41 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-20T00:55:57.829Z",
-  "expectedPublicCount": 1714,
-  "total": 1714,
+  "generatedAt": "2026-12-20T08:07:03.845Z",
+  "expectedPublicCount": 1715,
+  "total": 1715,
   "counts": {
     "entertainment": 496,
     "stocks": 251,
-    "archive": 967
+    "archive": 968
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224523737574",
+      "logNo": "224523737574",
+      "title": "부산 광안리 겨울 바다, 12월 드론쇼 시간과 해변 가는 길",
+      "url": "https://blog.naver.com/tnsqo1126/224523737574",
+      "publishedAt": "2026-12-20T03:10:56.000Z",
+      "dateLabel": "2026. 12. 20.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 겨울 바다와 밤하늘을 한자리에서 보고 싶다면 부산 광안리를 걸어보세요. 광안리 해변은 바다 건너 광안대교가 보이는 곳이에요. 밝은 시간에 해변을 걷고 토요일 저녁에는 드론 공연 시간에 맞춰 머무를 수 있어요. 12월 26일 토요일 공연과 해변으로 가는 길을 중심으로 살펴볼게요. 31일 카운트다운은 별도로 편성된 특별 공연이에요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfODMg/MDAxNzk3NzM2MTcxNzMz.BNFHGE8mmftIrA0zSmf9VMn65YZsgVKolN2z85084o8g.E0TxxMUM1pGabBzf6P5F_PU3zemR8IsrgzmUHdKjuY4g.PNG/00-cover.png?type=s3",
+      "tags": [
+        "광안리해수욕장",
+        "광안리드론쇼",
+        "부산겨울여행",
+        "광안리야경",
+        "광안리가는길"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224523544385",
       "logNo": "224523544385",
