@@ -4,15 +4,66 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-18T23:42:29.629Z",
-  "expectedPublicCount": 1713,
-  "total": 1713,
+  "generatedAt": "2026-12-20T00:55:57.829Z",
+  "expectedPublicCount": 1714,
+  "total": 1714,
   "counts": {
-    "entertainment": 495,
+    "entertainment": 496,
     "stocks": 251,
     "archive": 967
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224523544385",
+      "logNo": "224523544385",
+      "title": "굿파트너2 박해진, 박태수 변호사는 왜 차은경과 맞섰을까",
+      "url": "https://blog.naver.com/tnsqo1126/224523544385",
+      "publishedAt": "2026-12-19T23:15:32.000Z",
+      "dateLabel": "2026. 12. 20.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "차은경과 맞서는 박태수 SBS 금토드라마 ‘굿파트너2’에서 박해진이 연기하는 박태수는 차은경과 이혼 사건을 두고 경쟁하는 변호사입니다. 12월 19일 방송된 10회에서도 두 사람은 서로 다른 의뢰인의 편에 서서 맞붙었습니다. 박태수는 재판에서 증인에게 질문을 이어 가고, 차은경은 그 변론에 반박합니다. 박태수는 자신의 이름을 내건 법무법인 태수의 대표 변호사입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjBfNzEg/MDAxNzk3NzIyMDc3OTMy.aJyKFHOZJoBYj19R_-KpUq-_JM0r8msKU8mKlT3-OUQg.ioLzmcPRwD1sOvi9YBkuLAjZ18RsGhXW_EgiHfXLG68g.JPEG/still01.jpg?type=s3",
+      "tags": [
+        "박해진",
+        "굿파트너2",
+        "박태수",
+        "장나라",
+        "굿파트너210회"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "차은경과 맞서는 박태수",
+          "body": "SBS 금토드라마 ‘굿파트너2’에서 박해진이 연기하는 박태수는 차은경과 이혼 사건을 두고 경쟁하는 변호사입니다. 12월 19일 방송된 10회에서도 두 사람은 서로 다른 의뢰인의 편에 서서 맞붙었습니다. 박태수는 재판에서 증인에게 질문을 이어 가고, 차은경은 그 변론에 반박합니다."
+        },
+        {
+          "heading": "10회 법정에서 이어진 대립",
+          "body": "10회에서는 두 사람이 같은 사건의 양쪽에 서서 재판을 벌입니다. SBS가 공개한 장면에서 태수는 증인에게 질문하며 자신이 맡은 쪽의 주장을 펼칩니다. 은경은 태수의 변론에 반대하며 의뢰인을 지키려 합니다."
+        },
+        {
+          "heading": "박해진이 준비한 박태수",
+          "body": "박해진은 제작발표회에서 박태수 역을 위해 태닝을 하고 운동을 했다고 밝혔습니다. 이전에 맡았던 하얗고 병약한 이미지의 인물과 다른 모습을 보여주고 싶었다는 설명입니다. 촬영 당시에는 정장을 입은 모습을 위해 체중을 조금 줄였다고도 말했습니다."
+        },
+        {
+          "heading": "2006년 데뷔부터 굿파트너2까지",
+          "body": "영화진흥위원회가 운영하는 한국영화 데이터베이스에 따르면 박해진은 1983년생입니다. 2006년 드라마 ‘소문난 칠공주’로 데뷔한 뒤 여러 드라마와 영화에 출연했습니다. 씨네21 인물 정보에는 생년월일이 1983년 5월 1일로 기재돼 있습니다. 2026년 12월 20일 기준 만 43세입니다."
+        },
+        {
+          "heading": "다음 이야기를 보는 지점",
+          "body": "‘굿파트너2’는 최유나 작가가 쓰고 서민정 감독이 연출한 SBS 금토드라마입니다. 장나라가 차은경을, 김혜윤이 강혜성을, 박해진이 박태수를 연기합니다. 이혼 사건을 맡은 변호사들이 의뢰인의 상황에 따라 서로 협력하거나 대립합니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-20T00:55:57.829Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:188b4997ed93e892ca83c457e87225b010e344306ff6e81a279732bc463ea726"
+    },
     {
       "id": "naver:tnsqo1126:224522442642",
       "logNo": "224522442642",
