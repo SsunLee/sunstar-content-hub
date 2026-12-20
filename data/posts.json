@@ -4,15 +4,66 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-20T08:07:03.845Z",
-  "expectedPublicCount": 1715,
-  "total": 1715,
+  "generatedAt": "2026-12-20T23:32:17.886Z",
+  "expectedPublicCount": 1716,
+  "total": 1716,
   "counts": {
-    "entertainment": 496,
+    "entertainment": 497,
     "stocks": 251,
     "archive": 968
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224524594012",
+      "logNo": "224524594012",
+      "title": "굿파트너2 권해효, 김석훈 판사와 차은경의 15년 전 재판",
+      "url": "https://blog.naver.com/tnsqo1126/224524594012",
+      "publishedAt": "2026-12-20T23:11:53.000Z",
+      "dateLabel": "2026. 12. 21.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "15년 전 법원에서 만난 두 사람 차은경은 왜 김석훈을 만날 때마다 경계할까요. SBS 금토드라마 ‘굿파트너2’에서 권해효가 연기하는 김석훈과 장나라가 맡은 차은경 사이에는 15년 전 재판의 기억이 남아 있습니다. 김석훈은 약자의 권익을 강조해 온 판사이지만, 은경이 기억하는 모습은 그 평가와 다릅니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjMy/MDAxNzk3ODA4MjYxMTU1.a5F6fdndjcPo3FTT-hrPrGTCB3sh2UYgC6lJJisZXVkg.F1ReF-_zbDf3wmhcN5_FbgoCabnXz8mwzPIEflFN4_8g.JPEG/still01.jpg?type=s3",
+      "tags": [
+        "권해효",
+        "굿파트너2",
+        "김석훈",
+        "장나라",
+        "김석훈판사"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "15년 전 법원에서 만난 두 사람",
+          "body": "차은경은 왜 김석훈을 만날 때마다 경계할까요. SBS 금토드라마 ‘굿파트너2’에서 권해효가 연기하는 김석훈과 장나라가 맡은 차은경 사이에는 15년 전 재판의 기억이 남아 있습니다. 김석훈은 약자의 권익을 강조해 온 판사이지만, 은경이 기억하는 모습은 그 평가와 다릅니다."
+        },
+        {
+          "heading": "김석훈을 바라보는 서로 다른 시선",
+          "body": "김석훈은 사회적 약자의 권익을 강조하며 법조인들의 존경을 받아 온 인물로 소개됩니다. 강혜성은 그를 자신의 롤모델로 여겼습니다. 그러나 혜성은 어머니 정지영의 내연 상대가 김석훈이라는 사실을 알게 됩니다."
+        },
+        {
+          "heading": "10회에서 이어진 법정 대립",
+          "body": "12월 19일 방송된 10회에서도 차은경은 김석훈과 박태수가 관여한 사건을 맡았습니다. SBS 보도에 따르면 은경은 사건을 진행하는 과정에서 김석훈이 대형 로펌 제우스 대표의 사위라는 사실을 알게 됩니다. 이 사실은 15년 전 재판을 다시 떠올리는 계기가 됩니다."
+        },
+        {
+          "heading": "권해효의 연극과 영화 활동",
+          "body": "권해효는 1965년 11월 6일 태어났으며 2026년 12월 21일 기준 만 61세입니다. 영화진흥위원회 인물 소개에 따르면 1990년 연극 ‘사천의 착한 여자’로 무대에 데뷔했습니다. 1992년에는 영화 ‘명자 아끼꼬 쏘냐’에 출연하며 영화 활동도 시작했습니다."
+        },
+        {
+          "heading": "앞으로 확인할 이야기",
+          "body": "시청자들은 김석훈과 차은경 사이에 가족관계가 있는지도 궁금해하고 있습니다. 다만 현재 확인한 SBS 자료는 두 사람의 15년 전 재판과 갈등을 설명합니다. 친부 관계는 확인된 사실로 단정하기 어렵습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-20T23:32:17.886Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:8167155df82cbc3815b928c31b57e23e16d1baa1e76bae1544383b71d79cbfc5"
+    },
     {
       "id": "naver:tnsqo1126:224523737574",
       "logNo": "224523737574",
