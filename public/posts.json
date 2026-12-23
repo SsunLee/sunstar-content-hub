@@ -4,15 +4,44 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-23T02:17:38.594Z",
-  "expectedPublicCount": 1718,
-  "total": 1718,
+  "generatedAt": "2026-12-23T08:52:07.938Z",
+  "expectedPublicCount": 1719,
+  "total": 1719,
   "counts": {
-    "entertainment": 499,
+    "entertainment": 500,
     "stocks": 251,
     "archive": 968
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224527862795",
+      "logNo": "224527862795",
+      "title": "2026 SBS 가요대전, 내일부터 이틀...생방송은 몇 시에 시작할까",
+      "url": "https://blog.naver.com/tnsqo1126/224527862795",
+      "publishedAt": "2026-12-23T04:37:04.000Z",
+      "dateLabel": "2026. 12. 23.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "2026 SBS 가요대전 30주년은 12월 24일(목)과 25일(금) 일산 킨텍스 제1전시장에서 열립니다. SBS 발표를 전한 보도에 따르면 공연은 생방송이며, 시작은 24일 오후 4시 30분, 25일 오후 5시 30분입니다. 공식 안내의 본공연 시작 시각과 같습니다. 30주년을 맞아 처음으로 이틀에 나눠 열고, 출연은 모두 44팀입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMTAy/MDAxNzk4MDAwMjExNzY3.XKVvmNxPCUndqkiXvBjC-7xQn4Rc1AqZCZbFc9cXMrog.DoKvh4jiXybmXvUDItYuXPrgx2fOzVLzbSHPDrrL1Oog.PNG/card1_cover.png?type=s3",
+      "tags": [
+        "SBS가요대전",
+        "2026SBS가요대전",
+        "가요대전30주년",
+        "킨텍스",
+        "크리스마스이브",
+        "연말방송",
+        "생방송",
+        "방송"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224527548384",
       "logNo": "224527548384",
