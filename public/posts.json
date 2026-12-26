@@ -4,15 +4,67 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-25T13:42:39.213Z",
-  "expectedPublicCount": 1720,
-  "total": 1720,
+  "generatedAt": "2026-12-25T23:59:19.690Z",
+  "expectedPublicCount": 1721,
+  "total": 1721,
   "counts": {
-    "entertainment": 500,
+    "entertainment": 501,
     "stocks": 252,
     "archive": 968
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224531114457",
+      "logNo": "224531114457",
+      "title": "‘천천히 강렬하게’ 차승원, 작곡가 석길여가 민희를 만나기까지",
+      "url": "https://blog.naver.com/tnsqo1126/224531114457",
+      "publishedAt": "2026-12-25T23:14:15.000Z",
+      "dateLabel": "2026. 12. 26.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "작곡가 석길여를 찾아간 세 사람 넷플릭스 시리즈 ‘천천히 강렬하게’에서 차승원은 신인 가수를 스타로 만드는 작곡가 석길여를 연기합니다. 방민자와 박동구, 민희가 곡을 받으려고 길여의 집을 찾아가는 장면은 이들이 음악을 시작하기 위해 넘어야 할 문턱을 보여줍니다. 방민자와 동구, 민희는 작곡가 길여를 찾아갑니다. 세 사람의 목적은 민희가 부를 곡을 받는 것입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjZfMjI4/MDAxNzk4MjQwMzg4ODUw.bzVKHhYHIwrm_23o3FLWSCAEySaSJdRRlJQEh27kGTkg.L4S3xBIzoZctqqQWljoS-_0EuvIJl7_ZNR9dR2GIbMgg.JPEG/still01.jpg?type=s3",
+      "tags": [
+        "차승원",
+        "천천히강렬하게",
+        "석길여",
+        "김설현",
+        "넷플릭스",
+        "차승원석길여"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "작곡가 석길여를 찾아간 세 사람",
+          "body": "넷플릭스 시리즈 ‘천천히 강렬하게’에서 차승원은 신인 가수를 스타로 만드는 작곡가 석길여를 연기합니다. 방민자와 박동구, 민희가 곡을 받으려고 길여의 집을 찾아가는 장면은 이들이 음악을 시작하기 위해 넘어야 할 문턱을 보여줍니다."
+        },
+        {
+          "heading": "길여와 민희가 음악으로 만나는 자리",
+          "body": "넷플릭스는 석길여를 신인 가수도 최고의 스타로 만드는 작곡가로 소개했습니다. 민희는 자신만의 방식으로 성공을 향해 나아가는 인물입니다. 민희의 목소리와 길여의 음악이 만나는 과정은 두 사람의 관계를 따라갈 때 살펴볼 부분입니다."
+        },
+        {
+          "heading": "차승원이 그린 작곡가의 모습",
+          "body": "길여는 사람들을 문 앞에서 돌려보내다가도 다시 마주합니다. 차승원은 흐트러진 머리에 편한 옷차림으로 집 안에 머무는 길여를 보여줍니다. 민자 일행과 대화할 때는 상대를 바라보며 표정을 바꾸고, 문 앞에 선 사람들과 가까운 거리에서 말을 주고받습니다."
+        },
+        {
+          "heading": "모델에서 배우로 활동한 차승원",
+          "body": "차승원은 1970년 6월 7일에 태어났습니다. 2026년 12월 26일 기준 만 56세입니다. KBS 인물 소개에 따르면 1980년대 말 패션 모델로 데뷔했고 이후 영화와 드라마에서 활동했습니다."
+        },
+        {
+          "heading": "1960~80년대 연예계와 길여의 자리",
+          "body": "‘천천히 강렬하게’는 1960년대부터 1980년대까지 한국 연예계를 배경으로 합니다. 송혜교가 연기한 민자는 음반 산업에 뛰어들고, 공유가 맡은 동구는 어린 시절부터 알고 지낸 민자의 곁을 지킵니다. 김설현이 맡은 민희는 가수로 나아갑니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-25T23:59:19.690Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:492d2f9fdf2f4e913133a68f6a4b4ba4069aae9fc2a6948b34b9fd6ea16b9875"
+    },
     {
       "id": "naver:tnsqo1126:224530851373",
       "logNo": "224530851373",
