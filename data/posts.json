@@ -4,15 +4,41 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-26T18:52:02.346Z",
-  "expectedPublicCount": 1722,
-  "total": 1722,
+  "generatedAt": "2026-12-27T05:41:53.476Z",
+  "expectedPublicCount": 1723,
+  "total": 1723,
   "counts": {
     "entertainment": 501,
     "stocks": 253,
-    "archive": 968
+    "archive": 969
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224532377565",
+      "logNo": "224532377565",
+      "title": "부산 화명수목원 겨울 산책, 관람시간과 휴원일 가는 길",
+      "url": "https://blog.naver.com/tnsqo1126/224532377565",
+      "publishedAt": "2026-12-27T03:12:31.000Z",
+      "dateLabel": "2026. 12. 27.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 부산에서 나무와 계곡을 가까이 보고 싶다면 화명수목원을 살펴보세요. 금정산 자락에 자리한 화명수목원은 무료로 관람할 수 있는 부산의 공립 수목원이에요. 겨울 관람시간과 휴원일, 가는 길을 함께 확인해 볼게요. 화명수목원 겨울 방문 안내 1. 화명수목원 화명수목원 관람시간과 가는 길 월요일, 1월 1일, 설날과 추석 당일 휴원.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjdfMTg5/MDAxNzk4MzQxMDQ0ODky.3Ufc1_t7_qxikcCfSoU-hKrXXtJYt1bg3UPuBc3jGzIg.2OLkSbPk4stiiHiCmBzDrKhrug1tH78YNnwdKzcFREMg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "화명수목원",
+        "부산화명수목원",
+        "부산겨울여행",
+        "화명수목원가는길",
+        "부산수목원"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224531889808",
       "logNo": "224531889808",
