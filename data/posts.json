@@ -4,15 +4,63 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-27T18:52:45.421Z",
-  "expectedPublicCount": 1725,
-  "total": 1725,
+  "generatedAt": "2026-12-28T06:23:05.876Z",
+  "expectedPublicCount": 1726,
+  "total": 1726,
   "counts": {
-    "entertainment": 503,
+    "entertainment": 504,
     "stocks": 253,
     "archive": 969
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224533738926",
+      "logNo": "224533738926",
+      "title": "한지민 ‘그냥사람친구’ 5회, 12월 25일 휴방 뒤 언제 방송될까",
+      "url": "https://blog.naver.com/tnsqo1126/224533738926",
+      "publishedAt": "2026-12-28T04:07:24.000Z",
+      "dateLabel": "2026. 12. 28.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "한지민이 나오는 tvN 예능 ‘그냥사람친구’ 5회는 12월 25일 금요일에 방송되지 않았습니다. 다음 방송은 2027년 1월 1일 금요일 저녁 8시 35분입니다. “12월 25일에는 왜 쉬었나요” 브레이크뉴스는 12월 19일 tvN 발표를 인용해, ‘그냥사람친구’가 12월 25일 휴방하고 5회를 이듬해 1월 1일 저녁 8시 35분에 방송한다고 전했습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTk3/MDAxNzk4NDI5OTMzMzk1.jYi5HL35DJNljBpyZs5ELRO-rK8QCnFDefMQo904BIEg.tAzvBVavCPFYVMV0PxQ7zy-xHN6mO6jEJir0vJuzP9og.PNG/card1_cover.png?type=s3",
+      "tags": [
+        "한지민",
+        "그냥사람친구",
+        "이서진",
+        "tvN",
+        "방송",
+        "1월1일"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "“12월 25일에는 왜 쉬었나요”",
+          "body": "브레이크뉴스는 12월 19일 tvN 발표를 인용해, ‘그냥사람친구’가 12월 25일 휴방하고 5회를 이듬해 1월 1일 저녁 8시 35분에 방송한다고 전했습니다. 12월 25일은 금요일이라, 매주 금요일 저녁에 이어지던 방송이 한 주 비었습니다."
+        },
+        {
+          "heading": "“5회 예고에서는 무엇이 나오나요”",
+          "body": "tvN이 공개한 5회 예고는 방송 시각을 1월 1일 금요일 저녁 8시 35분으로 적었습니다. 예고 문구는 “2 : 2 : 2 ‘따로’ 여행 시작”이라고 하고, 그와 동시에 서진을 좌절하게 만든 돌발 상황이 생긴다고 소개합니다."
+        },
+        {
+          "heading": "“지난 방송에서 한지민은 무엇을 했나요”",
+          "body": "12월 18일 방송된 4회에서는 벨기에 숙소를 찾는 레이스가 나왔습니다. 브레이크뉴스는 기차 팀 한지민, 김용건, 정연이 지하철 팀 이서진, 박정수, 주헌보다 2분 먼저 숙소에 도착했다고 전했습니다. 한지민은 “이서진 이기는 게 너무 좋은 거야”라고 말했습니다."
+        },
+        {
+          "heading": "“새해 첫날에는 몇 시에 방송하나요”",
+          "body": "5회 방송 시각은 2027년 1월 1일 금요일 저녁 8시 35분입니다. 채널은 tvN입니다. 12월 25일 휴방 안내와 5회 예고가 같은 날짜와 시각을 가리킵니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-28T06:23:05.876Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:416296c5a0dfcd90f2e73c3f0ee1e9e08b0966ac256dfc9e85ed8043db113a32"
+    },
     {
       "id": "naver:tnsqo1126:224532931703",
       "logNo": "224532931703",
