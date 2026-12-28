@@ -4,15 +4,118 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-28T06:23:05.876Z",
-  "expectedPublicCount": 1726,
-  "total": 1726,
+  "generatedAt": "2026-12-28T18:59:40.210Z",
+  "expectedPublicCount": 1729,
+  "total": 1729,
   "counts": {
-    "entertainment": 504,
-    "stocks": 253,
+    "entertainment": 506,
+    "stocks": 254,
     "archive": 969
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224534478170",
+      "logNo": "224534478170",
+      "title": "케이뱅크 순이자마진 1.60%, 전 분기와 얼마나 달라졌을까요",
+      "url": "https://blog.naver.com/tnsqo1126/224534478170",
+      "publishedAt": "2026-12-28T13:27:53.000Z",
+      "dateLabel": "2026. 12. 28.",
+      "category": "stocks",
+      "categoryLabel": "주식",
+      "sourceCategoryNo": "109",
+      "summary": "본문 이해를 돕기 위한 연출 이미지입니다. 케이뱅크 순이자마진 1.60%, 전 분기와 얼마나 달라졌을까요 케이뱅크의 2026년 3분기 순이자마진은 1.60%입니다. 전 분기 1.59%보다 0.01%포인트 높고, 2025년 3분기 1.38%보다 0.22%포인트 높습니다. 회사가 발표한 분기별 수치를 비교한 결과입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTE2/MDAxNzk4NDY0NDQxMjE1.1ZJFAtEzWeSX8aF5nB4qKi8EymIq41IHnIPm9ztuQmwg.Q0jx0Vw9Km9SzMDKHn6j7g_iTqtuveIoNICvH7SlGEkg.PNG/hero.png?type=s3",
+      "tags": [
+        "케이뱅크",
+        "케이뱅크주가",
+        "순이자마진",
+        "은행주",
+        "NIM",
+        "은행실적"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "다섯 분기 동안 마진은 어떻게 움직였을까요",
+          "body": "회사가 제시한 순이자마진은 2025년 3분기 1.38%, 4분기 1.40%였습니다. 2026년에는 1분기 1.57%, 2분기 1.59%, 3분기 1.60%로 나타났습니다. 2025년 4분기에서 2026년 1분기 사이 상승 폭은 0.17%포인트였고, 이후 두 분기의 상승 폭은 각각 0.02%포인트와 0.01%포인트였습니다."
+        },
+        {
+          "heading": "가상자산사업자 제외 수치는 무엇이 다를까요",
+          "body": "실적발표 자료에서 가상자산사업자 관련 항목을 제외한 순이자마진은 2025년 3분기 1.75%, 2025년 4분기 1.80%, 2026년 1분기 1.97%, 2분기 1.96%, 3분기 1.92%입니다. 전체 순이자마진이 2026년 들어 1.57%에서 1.60%로 높아지는 동안 제외 기준 수치는 1.97%에서 1.92%로 낮아졌습니다."
+        },
+        {
+          "heading": "마진과 영업이익을 함께 봐야 하는 이유",
+          "body": "회사는 2026년 3분기 영업이익을 440억원으로 제시했습니다. 앞선 1분기와 2분기 영업이익은 각각 324억원과 270억원입니다. 이 숫자는 분기별 영업이익이며, 세 분기의 합계나 9개월 누적 이익과 구분해야 합니다."
+        },
+        {
+          "heading": "12월 28일 주가와 다음에 확인할 점",
+          "body": "네이버증권에 표시된 케이뱅크의 2026년 12월 28일 정규장 종가는 4,655원으로 전일 기준가 대비 55원, 1.17% 낮았습니다. 같은 화면의 4,665원은 애프터마켓 마감 수치입니다. 정규장과 시간외 가격을 같은 종가로 혼동하지 않도록 구분해야 합니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-28T18:59:40.210Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:6657f46bbfbe9f0b32d81ffdcf963ef29c6fa376c566deb3cb5867bc03849026"
+    },
+    {
+      "id": "naver:tnsqo1126:224534264864",
+      "logNo": "224534264864",
+      "title": "우기 ‘燕尾蝶’, 새 솔로곡일까...오월천 곡을 다시 부른 협업",
+      "url": "https://blog.naver.com/tnsqo1126/224534264864",
+      "publishedAt": "2026-12-28T10:27:39.000Z",
+      "dateLabel": "2026. 12. 28.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "아이들 우기가 12월 23일 공개한 ‘燕尾蝶(Swallowtail Butterfly)’는 새로 쓴 솔로 신곡이 아닙니다. 오월천 아신이 만들고 양정여가 먼저 부른 곡을, 오월천의 여성 가수 커버 프로젝트 《女也 2：Herstory 2 with Mayday》에서 우기가 다시 부른 곡입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMzAw/MDAxNzk4NDUyNzgxNjY4.zfTpAIxzq50R5PahABwpt-2wbx6w7dYHqI1xxRmGtrQg.3ACDuKTw02BJ31qxM89Q0TV7BVxX0eo2dbj-FlJ-k44g.JPEG/cover.jpg?type=s3",
+      "tags": [
+        "우기",
+        "아이들",
+        "燕尾蝶",
+        "오월천",
+        "연예뉴스",
+        "YUQI"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224534145682",
+      "logNo": "224534145682",
+      "title": "나연 근황, 12월 26일 KBS 연예대상 진행과 레드카펫",
+      "url": "https://blog.naver.com/tnsqo1126/224534145682",
+      "publishedAt": "2026-12-28T08:48:24.000Z",
+      "dateLabel": "2026. 12. 28.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "연예대상 진행을 맡은 나연 트와이스 나연이 12월 26일 열린 40주년 2026 KBS 연예대상에서 신동엽, 성시경과 함께 진행을 맡았습니다. KBS 2TV는 이날 밤 시상식을 방송했습니다. 세 진행자는 시상식에 앞서 레드카펫에 함께 섰습니다. 나연은 검은색 드레스를 입고 두 진행자 사이에서 취재진을 만났습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTkz/MDAxNzk4NDQ3NjQ5NjA0.DDTtRQegno1UuzKvEFuqMED1hZJluzwjCOq_Lc5gUA0g.4gnOO2bnBc9GqPrYN3Fh5bus3yJ99XMaSQZmCurcQosg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "나연",
+        "트와이스나연",
+        "나연근황",
+        "KBS연예대상",
+        "나연레드카펫",
+        "신동엽",
+        "성시경"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224533738926",
       "logNo": "224533738926",
