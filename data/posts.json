@@ -4,15 +4,119 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-28T18:59:40.210Z",
-  "expectedPublicCount": 1729,
-  "total": 1729,
+  "generatedAt": "2026-12-29T02:57:54.794Z",
+  "expectedPublicCount": 1732,
+  "total": 1732,
   "counts": {
-    "entertainment": 506,
+    "entertainment": 507,
     "stocks": 254,
-    "archive": 969
+    "archive": 971
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224535061179",
+      "logNo": "224535061179",
+      "title": "인덕션 프라이팬 비교|실바트 까리노 1+1 vs 테팔 매직핸즈 3종, 옵션 바꾸니 600원 차이?",
+      "url": "https://blog.naver.com/tnsqo1126/224535061179",
+      "publishedAt": "2026-12-29T02:02:29.000Z",
+      "dateLabel": "2026. 12. 29.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 계란말이 할 사각팬 하나, 아침에 계란 프라이 할 동그란 팬 하나. 이렇게 두 개를 고르면 얼마쯤 될까요? 실바트가 49,900원이고 테팔이 59,000원이니까 처음엔 실바트가 9,100원 저렴하거든요? 그런데 실바트 두 번째 팬을 20cm 원형으로 바꿔 보니 오히려 테팔이 600원 더…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMTUw/MDAxNzk4NTA0MjM5MTI5.JliIRxBELonkrlxbaPwLD4_pY51tsuL-xDa79TuNkXEg.LVn63rsUUay5ph5lG-1J_ZaFT3B1aZrhop7HinFA1zcg.JPEG/%BD%C7%B9%D9%C6%AE_%B1%EE%B8%AE%B3%EB_18cm_%BB%E7%B0%A2%C6%D2_1%2B1_%26middot%3B_%C3%E2%C3%B3_%BD%C7%B9%D9%C6%AE_%B0%F8%BD%C4%BD%BA%C5%E4%BE%EE.jpg?type=s3",
+      "tags": [
+        "인덕션프라이팬",
+        "실바트까리노",
+        "테팔매직핸즈",
+        "트라이미3종",
+        "계란말이팬",
+        "사각팬",
+        "프라이팬세트",
+        "분리형손잡이"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224534922184",
+      "logNo": "224534922184",
+      "title": "욕실 청소솔 비교|바이칸 vs 올지, 23,100원 차이인데 뭘 고를까요?",
+      "url": "https://blog.naver.com/tnsqo1126/224534922184",
+      "publishedAt": "2026-12-29T00:25:12.000Z",
+      "dateLabel": "2026. 12. 29.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 욕실 바닥 닦을 때는 긴 봉이 편한데, 변기 옆 좁은 틈을 닦을 땐 오히려 긴 손잡이가 걸리잖아요. 두 제품은 봉 길이부터 달라요. 바이칸은 살 때 길이를 고르고, 올지는 청소할 때 길이를 바꿀 수 있거든요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjhfODQg/MDAxNzk4NDQ0ODM2ODI1.MKJZ6X-IyYbFBhjsHmMX5OeZgkQj-mWUbxmVdAgZbcsg.wH8ZT423K5_bBnBZpv1JOz3vsbZu4-8h-HIkQf2sLUQg.JPEG/%B9%D9%C0%CC%C4%AD_%BF%E5%BD%C7%B9%D9%B4%DA%BC%D6_%BA%ED%B7%E7%BF%CD_%C8%AD%C0%CC%C6%AE_%26middot%3B_%C3%E2%C3%B3_%B9%D9%C0%CC%C4%AD_%B0%F8%BD%C4%BD%BA%C5%E4%BE%EE.jpg?type=s3",
+      "tags": [
+        "욕실청소솔",
+        "화장실청소솔",
+        "바이칸",
+        "바이칸청소솔",
+        "올지청소솔",
+        "욕실바닥솔",
+        "화장실바닥청소",
+        "청소용품추천"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224534823241",
+      "logNo": "224534823241",
+      "title": "오늘 배당락일, 지금 사면 연말 배당을 받을 수 있을까",
+      "url": "https://blog.naver.com/tnsqo1126/224534823241",
+      "publishedAt": "2026-12-28T22:41:13.000Z",
+      "dateLabel": "2026. 12. 29.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "오늘(12월 29일)은 12월 말 결산법인의 배당락일입니다. 오늘 주식을 새로 사면 이번 연말 배당은 받을 수 없습니다. 이번 배당을 받으려면 12월 28일 정규장이 끝날 때까지 매수했어야 합니다. 이미 28일까지 사서 배당 요건을 갖췄다면, 오늘 팔아도 이번 배당 권리는 남습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMjUz/MDAxNzk4NDk3MTkzNzM1.20IeRfjwWw85e8gvUq3IoZUzUEdgh26TzsQKgIveFykg.hOUGZ8lABVutybGGODqHMt-I2GuwqHGZvgEDbOYS9Ukg.PNG/card1_cover.png?type=s3",
+      "tags": [
+        "배당락일",
+        "연말배당",
+        "결산배당",
+        "주식배당",
+        "12월29일",
+        "증시휴장",
+        "한국거래소",
+        "코스피"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "\"오늘 사면 왜 배당을 못 받나요\"",
+          "body": "국내 주식은 매매가 체결된 날부터 2영업일 뒤에 결제됩니다. 배당을 받을 주주는 배당기준일에 이 결제가 끝난 보유자를 기준으로 정해집니다. 한국거래소는 올해 12월 31일을 연말 휴장일로 지정했습니다. 12월 말 결산법인의 배당락일은 그래서 12월 29일입니다."
+        },
+        {
+          "heading": "\"이미 가진 주식을 오늘 팔면 배당은 사라지나요\"",
+          "body": "사라지지 않습니다. 12월 28일까지 매수해 배당 요건을 갖췄다면, 배당락일인 오늘 팔아도 이번 배당을 받을 수 있습니다. 오늘 매도해도 실제 결제는 배당기준일 뒤에 이뤄지기 때문입니다."
+        },
+        {
+          "heading": "\"배당락일에는 주가가 배당금만큼 떨어지나요\"",
+          "body": "배당락일부터 새로 사는 사람은 이번 배당을 받지 못합니다. 그래서 주가가 배당만큼 조정될 수 있습니다. 현금배당이면 회사 자산 일부가 주주에게 넘어가므로, 그만큼 주가가 낮아질 요인이 생깁니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-29T02:57:54.794Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:9a556d3bf087760a4685beebaac77e9edb065063956a853b936a9ab3ceb3fc86"
+    },
     {
       "id": "naver:tnsqo1126:224534478170",
       "logNo": "224534478170",
