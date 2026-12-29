@@ -4,15 +4,71 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-29T02:57:54.794Z",
-  "expectedPublicCount": 1732,
-  "total": 1732,
+  "generatedAt": "2026-12-29T12:29:30.804Z",
+  "expectedPublicCount": 1734,
+  "total": 1734,
   "counts": {
-    "entertainment": 507,
+    "entertainment": 508,
     "stocks": 254,
-    "archive": 971
+    "archive": 972
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224535605291",
+      "logNo": "224535605291",
+      "title": "창문 외풍 막기|촘촘애 방풍비닐 vs 온데 문풍지, 1m 기준 얼마일까요?",
+      "url": "https://blog.naver.com/tnsqo1126/224535605291",
+      "publishedAt": "2026-12-29T08:52:24.000Z",
+      "dateLabel": "2026. 12. 29.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 창문은 꼭 닫았는데 커튼 밑으로 찬바람이 솔솔 들어올 때 있잖아요. 창틀 한쪽만 막으면 될지, 아예 창문을 덮어야 할지 고민되죠. 가격부터 보면 촘촘애 방풍비닐이 1,380원, 온데 문풍지가 2,900원이에요. 그런데 방풍비닐은 길이 10cm씩 끊어서 주문하는 가격이더라고요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjlfNTYg/MDAxNzk4NTI3NTkyMzc4.ButRot9iJRFusr0T_fB3DQ1A_WHvl2Z93P2fhAQpdIkg.74fga-NRGBbBE4awVhf-NNRu8LBW45x1aX7T5WjMzp8g.JPEG/%C3%CE%C3%CE%BE%D6_PVC_%B9%E6%C7%B3%BA%F1%B4%D2_%BA%A7%C5%A9%B7%CE_%BA%CE%C2%F8_%C0%E5%B8%E9_%26middot%3B_%C3%E2%C3%B3_%C1%A6%C0%CF%BA%CE%C1%F7%C6%F7.jpg?type=s3",
+      "tags": [
+        "창문외풍막기",
+        "방풍비닐",
+        "창문문풍지",
+        "촘촘애",
+        "온데문풍지",
+        "끼우는문풍지",
+        "창틀틈새막이",
+        "베란다방풍비닐"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224535601431",
+      "logNo": "224535601431",
+      "title": "한비 근황, 익스틴스 1월 데뷔와 응답하라 하이스쿨 무대",
+      "url": "https://blog.naver.com/tnsqo1126/224535601431",
+      "publishedAt": "2026-12-29T08:49:02.000Z",
+      "dateLabel": "2026. 12. 29.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "익스틴스로 데뷔를 앞둔 한비 한비가 SM엔터테인먼트의 새 보이그룹 익스틴스 멤버로 공개됐습니다. SM은 12월 28일 공식 계정을 통해 익스틴스가 2027년 1월 11일 데뷔한다고 밝혔습니다. 한비와 함께 송하, 다니엘, 현준, 하민, 저스틴, 하루타, 찰리, 여운이 멤버로 이름을 올렸습니다. 아홉 사람이 함께 새로운 팀으로 활동할 예정입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMjcw/MDAxNzk4NTM0MDc2NjAy.AFHL_0-nN2bnLq2NkCaO2dkgkDIWsFprEf4rdZoPpB4g.xEkFJwkUqQixpXmX7PNlTRiSckTBkorjISWARJ_7gNsg.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "한비",
+        "한비근황",
+        "익스틴스",
+        "XTNS",
+        "SMTR25",
+        "응답하라하이스쿨"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224535061179",
       "logNo": "224535061179",
