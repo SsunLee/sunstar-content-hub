@@ -4,15 +4,139 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-29T21:12:19.321Z",
-  "expectedPublicCount": 1735,
-  "total": 1735,
+  "generatedAt": "2026-12-30T11:52:11.782Z",
+  "expectedPublicCount": 1739,
+  "total": 1739,
   "counts": {
-    "entertainment": 508,
+    "entertainment": 509,
     "stocks": 255,
-    "archive": 972
+    "archive": 975
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224537107319",
+      "logNo": "224537107319",
+      "title": "양말만 널어도 건조대가 꽉 찬다면? 살림공간 3단 빨래집게로 26짝 널기",
+      "url": "https://blog.naver.com/tnsqo1126/224537107319",
+      "publishedAt": "2026-12-30T11:06:31.000Z",
+      "dateLabel": "2026. 12. 30.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 수건 널 자리가 모자랄 때, 양말만 따로 아래로 쭉 걸어두면 어떨까요? 살림공간 3단 양말 집게 6,900원에 기본 배송비 3,000원까지, 한 개에 9,900원이에요. 장점 ㅣ 양말 13켤레를 한곳에 세 단에 양말 26짝을 걸 수 있어요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzBfOTYg/MDAxNzk4NjE5MDg4ODI1.sJR9APluqUDDmvneb9Fxwb5Sl-Umb0IY0Auox1679Iog.r5j64BRX2L6BzfXnA7ZMLrL9akY-01dmStDP5s2IIl4g.JPEG/%B0%C7%C1%B6%B4%EB%BF%A1_%B0%C9%BE%EE_%B5%D0_3%B4%DC_%BE%E7%B8%BB_%C1%FD%B0%D4_%26middot%3B_%C3%E2%C3%B3_%BB%EC%B8%B2%B0%F8%B0%A3.jpg?type=s3",
+      "tags": [
+        "양말건조대",
+        "빨래집게",
+        "3단건조대",
+        "살림공간",
+        "생활꿀팁"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224536972679",
+      "logNo": "224536972679",
+      "title": "카리나 근황, 12월 29일 뮤직뱅크 무대와 가요대제전 진행",
+      "url": "https://blog.naver.com/tnsqo1126/224536972679",
+      "publishedAt": "2026-12-30T08:52:28.000Z",
+      "dateLabel": "2026. 12. 30.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "카리나의 12월 29일 뮤직뱅크 무대 에스파 카리나가 12월 29일 방송된 KBS 뮤직뱅크 글로벌 페스티벌 인 재팬에서 멤버들과 무대를 선보였습니다. KBS Kpop은 이날 에스파의 INTRO와 LEMONADE, SHAKIN’ 무대 영상을 공개했습니다. 카리나는 검은 무대 의상을 입고 보라색 마이크를 들었습니다. 에스파 멤버들은 무대 위에서 함께 노래하고 춤을 췄습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMjg1/MDAxNzk4NjIwNjk4NDA3.rZeGE9meBUX1EnrAFHmg-hO-vj4g_nTMCwvowGPlYXog.f3NVtnk_zzZj1cSJSFXo-r6C7qi71bFhi_LugBx05Jcg.JPEG/asset-04.jpg?type=s3",
+      "tags": [
+        "카리나",
+        "카리나근황",
+        "에스파",
+        "뮤직뱅크",
+        "가요대제전"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "카리나의 12월 29일 뮤직뱅크 무대",
+          "body": "에스파 카리나가 12월 29일 방송된 KBS 뮤직뱅크 글로벌 페스티벌 인 재팬에서 멤버들과 무대를 선보였습니다. KBS Kpop은 이날 에스파의 INTRO와 LEMONADE, SHAKIN’ 무대 영상을 공개했습니다."
+        },
+        {
+          "heading": "은색 의상으로 촬영한 비하인드",
+          "body": "에스파는 12월 23일 공식 채널에 프렌즈 아이드롭 촬영 비하인드도 공개했습니다. 카리나는 은색 상의와 검은색 하의를 입고 분홍색 배경 앞에 섰습니다."
+        },
+        {
+          "heading": "12월 31일 가요대제전 진행 예정",
+          "body": "카리나는 12월 31일 방송 예정인 MBC 가요대제전의 진행도 맡습니다. MBC는 샤이니 민호, 에스파 카리나, 투어스 도훈을 메인 MC로 발표했습니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-30T11:52:11.782Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:c0fcdfbc8e0dd13939b386f3e3f8b25220bf04979a17a5d21a4bdcec8f5e2663"
+    },
+    {
+      "id": "naver:tnsqo1126:224536929570",
+      "logNo": "224536929570",
+      "title": "화장실 고체 탈취제 비교|에이센트 2+1 vs 위프 2개, 300원 차이에 한 통 더?",
+      "url": "https://blog.naver.com/tnsqo1126/224536929570",
+      "publishedAt": "2026-12-30T08:18:27.000Z",
+      "dateLabel": "2026. 12. 30.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 거실 화장실에 하나, 안방 화장실에 하나. 두 군데 놓으려고 고체 탈취제 가격을 찾아봤어요. 에이센트는 18,800원, 위프는 37,900원이라 처음엔 두 배쯤 차이 나는 줄 알았거든요? 알고 보니 에이센트는 한 통 가격이고 위프는 두 통 가격이에요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTg2/MDAxNzk4NTk2NDQ5NTY5.S8Av5RmfRthCd6a7Wc5kgDuWx1l-Y4zoijFrezsUBZYg.uoTCxVhyhb8Gru4ylPlb67gLcUOVGFoD1K6DPAssvuog.JPEG/%BF%A1%C0%CC%BC%BE%C6%AE_%B5%A5%BF%C0%B5%E5%B8%AF%BD%BA_%C7%C1%B7%B9%BD%AC%B8%B0%B3%D9_350g_%26middot%3B_%C3%E2%C3%B3_%BF%A1%C0%CC%BC%BE%C6%AE.jpg?type=s3",
+      "tags": [
+        "고체탈취제",
+        "화장실탈취제",
+        "에이센트",
+        "데오드릭스",
+        "위프탈취제",
+        "프레쉬린넨",
+        "파인스틸",
+        "욕실용품"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224536522034",
+      "logNo": "224536522034",
+      "title": "부산 민주공원 겨울 나들이, 전시 관람시간과 새해 휴관일",
+      "url": "https://blog.naver.com/tnsqo1126/224536522034",
+      "publishedAt": "2026-12-30T03:13:21.000Z",
+      "dateLabel": "2026. 12. 30.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 부산에서 전시와 산책을 함께 즐길 수 있는 민주공원을 소개할게요. 민주항쟁기념관 상설전시와 진행 중인 기획전의 이용 정보를 살펴봐요. 방문일에는 휴관일과 입장 마감 시간을 꼭 확인해 주세요. 부산 민주공원 방문 안내 1. 부산 민주공원 민주공원 전시와 산책 매주 월요일, 1월 1일, 설날·추석 당일 휴관. 공휴일에 따른 휴관은 공식 문의.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTgz/MDAxNzk4NjAwMzAzNDgy.hW9vhoPpSR4Cyaf4q-zMWCA3anL7NOAzT4ZOpxn3ne8g.vyRKDvMwbIFXxYEBaew4bn1f9jWhIEgxZdinvbhG0Usg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "부산민주공원",
+        "민주공원관람시간",
+        "민주항쟁기념관",
+        "부산전시",
+        "부산가볼만한곳"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224535884988",
       "logNo": "224535884988",
