@@ -4,15 +4,92 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-30T23:42:10.966Z",
-  "expectedPublicCount": 1740,
-  "total": 1740,
+  "generatedAt": "2026-12-31T09:23:50.655Z",
+  "expectedPublicCount": 1742,
+  "total": 1742,
   "counts": {
-    "entertainment": 509,
+    "entertainment": 510,
     "stocks": 256,
-    "archive": 975
+    "archive": 976
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224538354599",
+      "logNo": "224538354599",
+      "title": "장원영 근황, 2026 SBS 가요대전 아이브 무대와 12월 공개 직캠",
+      "url": "https://blog.naver.com/tnsqo1126/224538354599",
+      "publishedAt": "2026-12-31T08:54:30.000Z",
+      "dateLabel": "2026. 12. 31.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "무대 위에 선 장원영 12월 24일 가요대전에 선 장원영 아이브 장원영은 12월 24일 열린 2026 SBS 가요대전에서 멤버들과 무대에 올랐습니다. SBS가 공개한 무대 영상에는 도입부와 ‘Girls Girls Girls’, 연결 구간을 거쳐 ‘Looks Can Kill’로 이어지는 순서가 담겼습니다. SBS의 장원영 개인 직캠은 12월 28일에 공개됐습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzFfNzUg/MDAxNzk4NzA3MjIwMjA5.3kvCtO286Z2bNLmYz40c-wuKwRb1rElQCaLFWM9zw0gg.kVVmxn6K2iTt1cElUT_s9haGYCYdefwoGKfRdTAaB-gg.JPEG/final-10.jpg?type=s3",
+      "tags": [
+        "장원영",
+        "아이브",
+        "장원영근황",
+        "SBS가요대전",
+        "LooksCanKill"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "12월 24일 가요대전에 선 장원영",
+          "body": "아이브 장원영은 12월 24일 열린 2026 SBS 가요대전에서 멤버들과 무대에 올랐습니다. SBS가 공개한 무대 영상에는 도입부와 ‘Girls Girls Girls’, 연결 구간을 거쳐 ‘Looks Can Kill’로 이어지는 순서가 담겼습니다. SBS의 장원영 개인 직캠은 12월 28일에 공개됐습니다."
+        },
+        {
+          "heading": "무대 앞쪽으로 이어진 동선",
+          "body": "공연이 시작되면 장원영과 멤버들은 높은 곳에서 등장합니다. 계단과 무대 앞쪽을 오가며 자리를 바꾸고, 댄서들도 양옆에서 대형을 만듭니다. 붉은색 화면과 조명이 무대 뒤편을 채웁니다."
+        },
+        {
+          "heading": "흰색 상의와 데님 차림",
+          "body": "장원영은 흰색 상의에 데님 바지를 맞춰 입고 흰색 장식을 허리 뒤쪽에 더했습니다. 멤버들도 흰색과 데님을 각기 다르게 조합했습니다. 밝은 의상은 붉은색과 보라색 조명 아래에서 무대 배경과 구분됩니다."
+        },
+        {
+          "heading": "Looks Can Kill 무대",
+          "body": "후반부에는 ‘Looks Can Kill’ 무대가 이어집니다. 장원영은 멤버들과 나란히 서거나 앞쪽으로 나와 안무를 소화합니다. 무대 바닥을 비추는 빛과 뒤편 화면의 색이 바뀌면서 앞부분과 다른 분위기가 만들어집니다."
+        },
+        {
+          "heading": "멤버들과 함께 마친 공연",
+          "body": "공연이 끝나갈 무렵 아이브 멤버들과 댄서들이 무대 위에 모여 마지막 대형을 만듭니다. 장원영은 멤버들 사이에서 동작을 이어가고, 무대 앞쪽에는 불꽃 효과가 나타납니다."
+        }
+      ],
+      "detailUpdatedAt": "2026-12-31T09:23:50.655Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:7c6d91419dbf3a3c40bde248ce0c731016b6e696c34d205bedf2067629cd4ebb"
+    },
+    {
+      "id": "naver:tnsqo1126:224537914536",
+      "logNo": "224537914536",
+      "title": "부산 다대포해수욕장 겨울 산책, 주차와 낙조분수 운영 안내",
+      "url": "https://blog.naver.com/tnsqo1126/224537914536",
+      "publishedAt": "2026-12-31T03:11:48.000Z",
+      "dateLabel": "2026. 12. 31.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "119",
+      "summary": "안녕하세요, 쑨쑨배예요. 부산 다대포에서 겨울 바다와 산책길을 함께 둘러볼게요. 해변 입장료부터 주차, 낙조분수 운영 기간까지 방문 전에 알아둘 정보를 살펴봐요. 일몰 시각과 당일 현장 안내를 확인한 뒤 방문해 주세요. 다대포해수욕장 겨울 산책 1. 다대포해수욕장 다대포 해변과 산책길 낙조분수 2026년 운영은 9월 30일 종료.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMjMw/MDAxNzk4Njg2NjE0MDcz.4PksNmxuhOB_wpPSInWbMumTHrLt-KbXU2HnF0xbW9Ig.GYINu6ux40LZkwNsMSd0j2ylr5n-ugvgj4QQFPeCs5wg.PNG/00-cover.png?type=s3",
+      "tags": [
+        "다대포해수욕장",
+        "다대포겨울바다",
+        "다대포낙조분수",
+        "다대포주차장",
+        "고우니생태길"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224537256803",
       "logNo": "224537256803",
