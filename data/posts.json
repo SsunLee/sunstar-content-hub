@@ -4,15 +4,41 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-31T09:23:50.655Z",
-  "expectedPublicCount": 1742,
-  "total": 1742,
+  "generatedAt": "2026-12-31T17:53:58.461Z",
+  "expectedPublicCount": 1743,
+  "total": 1743,
   "counts": {
     "entertainment": 510,
-    "stocks": 256,
+    "stocks": 257,
     "archive": 976
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224538650225",
+      "logNo": "224538650225",
+      "title": "서진시스템 담보주식 9,651주 증가, 설정금액은 왜 9억원 줄었을까요",
+      "url": "https://blog.naver.com/tnsqo1126/224538650225",
+      "publishedAt": "2026-12-31T13:28:38.000Z",
+      "dateLabel": "2026. 12. 31.",
+      "category": "stocks",
+      "categoryLabel": "주식",
+      "sourceCategoryNo": "109",
+      "summary": "본문 이해를 돕기 위한 연출 이미지입니다. 담보 주식은 늘고 설정금액은 줄었습니다 서진시스템이 2026년 12월 30일 정정한 공시에 따르면 최대주주의 누적 담보제공 주식은 724만 2,964주에서 725만 2,615주로 9,651주 늘었습니다. 반면 담보설정금액 총액은 2,477억 8,000만원에서 2,468억 8,000만원으로 9억원 줄었습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMzAg/MDAxNzk4NzIzNjg4ODU1.X2ghtOakEL1VFImlUUwrXRjFgFr6GcJ0q8QCqVFeh-Ig.hMaM1DCHRAZHYNUSSgvo243ufFO8JS3kbiQ6yqEk3EQg.PNG/hero.png?type=s3",
+      "tags": [
+        "서진시스템",
+        "서진시스템주가",
+        "주식담보대출",
+        "최대주주",
+        "공시분석"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224538354599",
       "logNo": "224538354599",
