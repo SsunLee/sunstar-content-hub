@@ -4,15 +4,117 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2026-12-31T17:53:58.461Z",
-  "expectedPublicCount": 1743,
-  "total": 1743,
+  "generatedAt": "2027-01-01T16:40:53.587Z",
+  "expectedPublicCount": 1745,
+  "total": 1745,
   "counts": {
-    "entertainment": 510,
-    "stocks": 257,
+    "entertainment": 511,
+    "stocks": 258,
     "archive": 976
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224539798355",
+      "logNo": "224539798355",
+      "title": "SK하이닉스 12월 30일 종가 112만 9천원, 시간외 최종가와 왜 다를까요",
+      "url": "https://blog.naver.com/tnsqo1126/224539798355",
+      "publishedAt": "2027-01-01T13:28:29.000Z",
+      "dateLabel": "2027. 1. 1.",
+      "category": "stocks",
+      "categoryLabel": "주식",
+      "sourceCategoryNo": "109",
+      "summary": "본문 이해를 돕기 위한 연출 이미지입니다. 정규장 종가와 최종가는 5,000원 차이 SK하이닉스 주식의 2026년 마지막 거래일인 12월 30일 정규장 종가는 112만 9,000원입니다. 네이버증권에 표시된 애프터마켓 최종가는 112만 4,000원입니다. 두 가격의 차이는 5,000원이며, 서로 다른 거래 시간대에 형성된 가격입니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjg3/MDAxNzk4ODEwMDc2NzA0.yD4UsNEsaMwaBj3qsoZG-G1Sp7YLMRIIhhQA9PjYbjgg.PqfW5Vcf0dY3nC7QOtBHdEdUO3wwRjNUcpn7MFrn6ZIg.PNG/hero.png?type=s3",
+      "tags": [
+        "SK하이닉스",
+        "SK하이닉스주가",
+        "주식종가",
+        "시간외거래",
+        "주식시세"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "정규장 종가와 최종가는 5,000원 차이",
+          "body": "SK하이닉스 주식의 2026년 마지막 거래일인 12월 30일 정규장 종가는 112만 9,000원입니다. 네이버증권에 표시된 애프터마켓 최종가는 112만 4,000원입니다. 두 가격의 차이는 5,000원이며, 서로 다른 거래 시간대에 형성된 가격입니다."
+        },
+        {
+          "heading": "거래량과 고저가도 거래 기준을 살펴야 합니다",
+          "body": "네이버증권의 상단 시세에는 시가 113만원, 고가 113만 3,000원, 저가 110만 9,000원, 거래량 235만 7,112주가 표시됩니다. 거래대금은 2조 6,358억원입니다. 사이트는 시가와 고가, 저가, 거래량 및 거래대금을 KRX와 NXT 통합 기준으로 제공한다고 안내합니다."
+        },
+        {
+          "heading": "전일 기준가에서 두 가격까지",
+          "body": "정규장 종가 112만 9,000원은 기준가 115만 7,000원에서 약 2.42% 낮습니다. 애프터마켓 최종가 112만 4,000원은 기준가에서 약 2.85% 낮습니다. 두 등락률은 같은 기준가와 서로 다른 가격을 비교한 값입니다."
+        },
+        {
+          "heading": "최근 실적은 주가와 별도로 확인합니다",
+          "body": "SK하이닉스가 2026년 10월 28일 발표한 3분기 잠정실적은 매출 104조 6,155억원, 영업이익 83조 3,338억원, 순이익 39조 7,756억원입니다. 회사가 제시한 영업이익률은 80%입니다. 이 수치는 2026년 3분기 실적이며 12월 30일 하루의 주가나 거래량과 기간이 다릅니다."
+        },
+        {
+          "heading": "다음 거래일에 확인할 항목",
+          "body": "네이버증권 상단에는 시가총액 797조 9,761억원과 외국인 소진율 49.05%가 표시됩니다. 사이트는 시가총액과 투자지표를 KRX 기준으로 제공한다고 안내합니다. 외국인 소진율은 화면에 표시된 보유 관련 지표이므로 당일 외국인 순매수량이나 매도 이유와 혼동하지 않아야 합니다."
+        }
+      ],
+      "detailUpdatedAt": "2027-01-01T16:40:53.587Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:770219deb6b7d0cdb778a43a686a98dbe32ac6e163fb45f81d2385e6df67cc06"
+    },
+    {
+      "id": "naver:tnsqo1126:224539533741",
+      "logNo": "224539533741",
+      "title": "도훈 근황, 12월 31일 가요대제전 진행과 음중보이즈 무대",
+      "url": "https://blog.naver.com/tnsqo1126/224539533741",
+      "publishedAt": "2027-01-01T08:49:21.000Z",
+      "dateLabel": "2027. 1. 1.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "12월 25일 SBS 가요대전 도훈 12월 31일 가요대제전 진행 투어스 도훈은 2026년 12월 31일 방송된 MBC 가요대제전의 진행을 맡았습니다. MBC가 공개한 진행자 명단에는 샤이니 민호와 에스파 카리나, 투어스 도훈이 함께 이름을 올렸습니다. 방송은 이날 밤 8시 50분부터 시작했습니다. 도훈은 진행뿐 아니라 특별 무대에도 참여했습니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNDIg/MDAxNzk4NzkzMzA2MDM3.hBIpW45wjQWoqHhqWwwQyUK90ouTc25hZI0_eVF1Qskg.GatIi60X6zmZQ7edGjnyFJOqdQNTNsvnHknfxAZHaCgg.JPEG/sbs-26.jpg?type=s3",
+      "tags": [
+        "도훈",
+        "투어스",
+        "도훈근황",
+        "MBC가요대제전",
+        "음중보이즈"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "12월 31일 가요대제전 진행",
+          "body": "투어스 도훈은 2026년 12월 31일 방송된 MBC 가요대제전의 진행을 맡았습니다. MBC가 공개한 진행자 명단에는 샤이니 민호와 에스파 카리나, 투어스 도훈이 함께 이름을 올렸습니다. 방송은 이날 밤 8시 50분부터 시작했습니다."
+        },
+        {
+          "heading": "음중보이즈의 셜록 무대",
+          "body": "도훈은 성호, 상원, 규빈과 함께 음중보이즈로 무대에 올랐습니다. 네 사람은 샤이니의 ‘Sherlock·셜록 (Clue + Note)’을 선보였습니다. MBC 공식 채널에 공개된 무대에는 검은색 의상을 맞춰 입은 네 사람이 조명 아래에서 안무를 이어가는 모습이 담겼습니다."
+        },
+        {
+          "heading": "크리스마스에 선 SBS 무대",
+          "body": "도훈은 앞서 12월 25일 SBS 가요대전에서도 투어스 멤버들과 무대에 섰습니다. SBS가 공개한 도훈 개인 직캠의 곡은 핑클의 ‘영원한 사랑’입니다. 무대 위 도훈은 흰색 재킷과 반바지를 입고 마이크를 들었습니다."
+        },
+        {
+          "heading": "투어스 멤버들과 함께한 장면",
+          "body": "도훈은 무대 앞쪽에서 노래하다가 멤버들과 가까이 모여 안무를 이어갑니다. 손을 들어 올리거나 몸을 돌리는 동작을 함께 맞추고, 노래하는 멤버 곁에서 다음 자리를 준비하는 모습도 볼 수 있습니다."
+        },
+        {
+          "heading": "한 주 사이 이어진 연말 활동",
+          "body": "12월 25일 SBS 가요대전에서는 투어스 멤버들과 ‘영원한 사랑’ 무대에 섰고, 31일 MBC 가요대제전에서는 진행과 음중보이즈 무대로 연말을 보냈습니다. 두 방송은 서로 다른 날짜에 열린 별개의 행사입니다."
+        }
+      ],
+      "detailUpdatedAt": "2027-01-01T16:40:53.587Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:acb1d883cbf2b4bb83fcac2b434eca93b01eb2afe76651d6db0aec2962109e26"
+    },
     {
       "id": "naver:tnsqo1126:224538650225",
       "logNo": "224538650225",
