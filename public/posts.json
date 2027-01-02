@@ -4,15 +4,121 @@
     "title": "쑨쑨배 블로그",
     "url": "https://blog.naver.com/tnsqo1126"
   },
-  "generatedAt": "2027-01-01T16:40:53.587Z",
-  "expectedPublicCount": 1745,
-  "total": 1745,
+  "generatedAt": "2027-01-02T13:40:01.224Z",
+  "expectedPublicCount": 1748,
+  "total": 1748,
   "counts": {
-    "entertainment": 511,
+    "entertainment": 512,
     "stocks": 258,
-    "archive": 976
+    "archive": 978
   },
   "posts": [
+    {
+      "id": "naver:tnsqo1126:224540647126",
+      "logNo": "224540647126",
+      "title": "장원영 근황, 홍콩 디즈니랜드 점등식과 겨울왕국 친구들을 만난 하루",
+      "url": "https://blog.naver.com/tnsqo1126/224540647126",
+      "publishedAt": "2027-01-02T08:49:27.000Z",
+      "dateLabel": "2027. 1. 2.",
+      "category": "entertainment",
+      "categoryLabel": "연예",
+      "sourceCategoryNo": "110",
+      "summary": "이동하며 이야기하는 장원영 현장에서 인사하는 장원영 홍콩에서 보낸 하루 아이브 장원영이 홍콩 디즈니랜드의 크리스마스 행사에 초대받아 캐릭터들을 만나고 트리 점등식에 참여했습니다. 아이브 공식 채널은 이 일정을 담은 비하인드 영상을 2026년 12월 23일 공개했습니다. 영상 공개일과 현장 행사일은 서로 다릅니다.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjY3/MDAxNzk4ODc5NzA5NDI5.xsaEJ9DM9XRDCD2EtgSppRcXpfmfHbWxbhLUEIyr3SIg.O6HYuSHtti8zr89WSgQctwCzu6OH82ZeCpDSX1khMpog.JPEG/asset-01.jpg?type=s3",
+      "tags": [
+        "장원영",
+        "장원영근황",
+        "아이브",
+        "IVE",
+        "홍콩디즈니랜드",
+        "장원영디즈니랜드",
+        "장원영점등식",
+        "아이브장원영"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified",
+      "detailSections": [
+        {
+          "heading": "홍콩에서 보낸 하루",
+          "body": "아이브 장원영이 홍콩 디즈니랜드의 크리스마스 행사에 초대받아 캐릭터들을 만나고 트리 점등식에 참여했습니다. 아이브 공식 채널은 이 일정을 담은 비하인드 영상을 2026년 12월 23일 공개했습니다. 영상 공개일과 현장 행사일은 서로 다릅니다."
+        },
+        {
+          "heading": "올라프와 만난 장원영",
+          "body": "장원영이 가장 먼저 만난 캐릭터는 올라프였습니다. 장원영은 행사장에 모인 사람들에게 인사한 뒤 올라프와 함께 움직이며 사진을 남겼습니다. 작은 올라프 인형을 들고 캐릭터와 함께 서 있는 모습도 볼 수 있습니다."
+        },
+        {
+          "heading": "안나와 엘사를 만난 시간",
+          "body": "장원영은 이어서 겨울왕국 공간에서 안나와 엘사를 만났습니다. 세 사람은 서로 인사를 나누고 나란히 서서 사진을 찍었습니다. 장원영은 두 캐릭터와 손을 잡고 함께 동작을 따라 하기도 했습니다."
+        },
+        {
+          "heading": "산타 구피와 함께한 점등식",
+          "body": "저녁에는 메인 스트리트에 크리스마스트리가 모습을 드러냈습니다. 장원영은 산타 구피와 함께 등장해 관객들에게 인사하고 트리를 밝히는 순서에 참여했습니다. 두 사람은 점등에 앞서 함께 소원을 비는 시간도 가졌습니다."
+        },
+        {
+          "heading": "행사가 끝난 뒤에도 이어진 하루",
+          "body": "점등식을 마친 장원영은 현장의 크리스마스 장식 앞에서 사진을 남겼습니다. 이후에는 식당에서 디즈니 캐릭터를 모티브로 한 음식과 디저트를 살펴봤습니다. 캐릭터가 그려진 망토를 두른 모습도 보였습니다."
+        }
+      ],
+      "detailUpdatedAt": "2027-01-02T13:40:01.224Z",
+      "detailExtractionVersion": 3,
+      "detailContentHash": "sha256:3df89c34fa313c93a9e27937c5f36908f872e71d9b50d6b7fcc91a9228e8280d"
+    },
+    {
+      "id": "naver:tnsqo1126:224540505862",
+      "logNo": "224540505862",
+      "title": "“이 컵 써도 돼?” 식기세척기 돌렸는지 한눈에 보는 자석 표시판",
+      "url": "https://blog.naver.com/tnsqo1126/224540505862",
+      "publishedAt": "2027-01-02T06:26:01.000Z",
+      "dateLabel": "2027. 1. 2.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 물만 마신 컵은 대충 헹궈놔도 깨끗해 보이잖아요. 아침에 넣어두고 저녁에 식세기를 돌리는 집에선 가족들이 헷갈리기 쉬워요. 프로자취러 식기세척기 자석 표시판 · 실버 D타입 표시판은 5,100원이고 기본 배송비까지 더하면 8,100원이에요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjc4/MDAxNzk4Nzk2MjkwNjY3.GPUyEQ45pN5nAUcIY2-BoAtsAfcUC-kPQuEBtaPd1Ksg.Lz0riXvtevCyhmY7-5dR03FU4KBu5EtrVRMoJA2RmIog.PNG/%BD%C4%BC%BC%B1%E2_%BD%C7%B9%F6_%C7%A5%BD%C3%C6%C7_%26middot%3B_%C3%E2%C3%B3_%C4%C1%BC%C1%C7%C1%B7%CE.png?type=s3",
+      "tags": [
+        "식기세척기",
+        "식세기표시판",
+        "식세기자석",
+        "주방용품",
+        "생활꿀팁"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
+    {
+      "id": "naver:tnsqo1126:224540503853",
+      "logNo": "224540503853",
+      "title": "계란 한 판에 반찬통 둘 자리가 없다면? 스토리빙 3단 계란 보관함",
+      "url": "https://blog.naver.com/tnsqo1126/224540503853",
+      "publishedAt": "2027-01-02T06:23:58.000Z",
+      "dateLabel": "2027. 1. 2.",
+      "category": "archive",
+      "categoryLabel": "기록",
+      "sourceCategoryNo": "118",
+      "summary": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 계란 한 판 사 오면 반찬통을 이리저리 옮기게 되잖아요. 요건 계란 30개를 세 층으로 나눠 담아서 깊이 10cm만 차지해요. 스토리빙 폴딩 계란 보관함 3단 30구 5,000원에 기본 배송비 2,500원까지, 한 개에 7,500원이에요.…",
+      "image": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNTkg/MDAxNzk4Nzc0NTIwNDA3.wH2pkOPvHqP5qSBf_OVvB4e7F4_2OSAl6Xjvy_3svd8g.IQPzZmS7sV6fMBYqHdujkjkJLTR5lFSmiyZR_18kaxEg.JPEG/%B0%E8%B6%F5%C0%BB_%B4%E3%B4%C2_3%B4%DC_%C6%AE%B7%B9%C0%CC_%26middot%3B_%C3%E2%C3%B3_%BD%BA%C5%E4%B8%AE%BA%F9.jpg?type=s3",
+      "tags": [
+        "계란보관함",
+        "계란트레이",
+        "냉장고정리",
+        "스토리빙",
+        "생활꿀팁"
+      ],
+      "candidate": "",
+      "work": "",
+      "role": "",
+      "stockCode": "",
+      "searchAllowed": true,
+      "verificationLevel": "rss_verified"
+    },
     {
       "id": "naver:tnsqo1126:224539798355",
       "logNo": "224539798355",
